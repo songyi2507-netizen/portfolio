@@ -922,8 +922,9 @@ a:hover { color:#eddcb0; }
 
       <div class="case-study-part">
         <h3>다른 매장의 현장 사진</h3>
+        <p class="case-study-summary">동탄호수공원점은 TV·세탁가전 쪽과 스탠바이미 쪽을 함께 담았고, 이도점 사진은 상단 행어부터 제품별 POP와 바닥 띠지까지 한눈에 보여줍니다.</p>
         <div class="case-study-pair">
-          <sc-for list="{{ himartPhotos }}" as="ph" hint-placeholder-count="3">
+          <sc-for list="{{ himartPhotos }}" as="ph" hint-placeholder-count="6">
             <figure>
               <button type="button" class="case-study-visual" aria-label="{{ ph.zoomLabel }}" sc-camel-on-click="{{ ph.onClick }}">
                 <img src="{{ ph.src }}" alt="{{ ph.zoomLabel }}" loading="lazy">
@@ -1911,7 +1912,10 @@ class Component extends DCLogic {
       himartPhotos: [
         { src: 'assets/himart-gwanggyo.jpg', label: '롯데하이마트 광교 롯데몰점' },
         { src: 'assets/himart-apgujeong.jpg', label: '롯데하이마트 압구정점' },
-        { src: 'assets/himart-yeokgok.jpg', label: '롯데하이마트 역곡점' }
+        { src: 'assets/himart-dongtan-lake-tv-v1.webp', label: '롯데하이마트 동탄호수공원점 · TV·세탁가전 쪽' },
+        { src: 'assets/himart-dongtan-lake-display-v1.webp', label: '롯데하이마트 동탄호수공원점 · 스탠바이미 쪽' },
+        { src: 'assets/himart-yeokgok.jpg', label: '롯데하이마트 역곡점' },
+        { src: 'assets/himart-ido-sale-v1.webp', label: '롯데하이마트 이도점 · 행사존 정면' }
       ].map(photo => ({
         ...photo,
         src: __r(photo.src),
