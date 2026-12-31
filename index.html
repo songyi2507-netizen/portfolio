@@ -246,30 +246,30 @@ h1[style*="clamp(52px"] { font-size: clamp(40px, 5vw, 72px) !important; line-hei
 }
 .project-detail-link { display: inline-block; margin-top: 20px; font-size: 14px; }
 .hero-project:focus-visible, .hero-work-link:focus-visible, .project-detail-link:focus-visible,
-.jeju-visual:focus-visible, .project-close:focus-visible { outline: 2px solid #d9c18a; outline-offset: 3px; }
-.jeju-content { max-width: 1180px; margin-inline: auto; }
-.jeju-content h2 { font: 800 clamp(34px, 5vw, 66px)/1.08 'Manrope', sans-serif; letter-spacing: -.04em; margin: 0 0 18px; }
-.jeju-content h3 { font: 800 clamp(23px, 3vw, 34px)/1.25 'Manrope', sans-serif; margin: 0 0 16px; }
-.jeju-content p { color: #c9c3b6; line-height: 1.8; margin: 0 0 20px; }
-.jeju-kicker { font-size: 13px; color: #d9c18a; font-weight: 700; letter-spacing: .08em; margin-bottom: 14px; }
-.jeju-summary { max-width: 66ch; }
-.jeju-facts {
+.case-study-visual:focus-visible, .project-close:focus-visible { outline: 2px solid #d9c18a; outline-offset: 3px; }
+.case-study-content { max-width: 1180px; margin-inline: auto; }
+.case-study-content h2 { font: 800 clamp(34px, 5vw, 66px)/1.08 'Manrope', sans-serif; letter-spacing: -.04em; margin: 0 0 18px; }
+.case-study-content h3 { font: 800 clamp(23px, 3vw, 34px)/1.25 'Manrope', sans-serif; margin: 0 0 16px; }
+.case-study-content p { color: #c9c3b6; line-height: 1.8; margin: 0 0 20px; }
+.case-study-kicker { font-size: 13px; color: #d9c18a; font-weight: 700; letter-spacing: .08em; margin-bottom: 14px; }
+.case-study-summary { max-width: 66ch; }
+.case-study-facts {
   margin: 28px 0 40px; padding: 24px 0; display: grid; grid-template-columns: 1fr 1fr 1.5fr;
   gap: 20px; border-block: 1px solid rgba(255,255,255,.14);
 }
-.jeju-facts dt { color: #d9c18a; font-size: 13px; font-weight: 700; margin-bottom: 7px; }
-.jeju-facts dd { margin: 0; line-height: 1.6; }
-.jeju-content figure { margin: 0; min-width: 0; }
-.jeju-content figcaption { margin-top: 10px; color: #bdb5a7; font-size: 13px; line-height: 1.5; }
-.jeju-visual { display: block; width: 100%; border: 1px solid rgba(255,255,255,.13); border-radius: 16px; padding: 0; overflow: hidden; background: #141617; cursor: zoom-in; }
-.jeju-visual img { display: block; width: 100%; height: auto; }
-.jeju-cover img { max-height: 680px; object-fit: cover; }
-.jeju-content .jeju-part { margin-top: clamp(44px, 7vw, 86px); }
-.jeju-pair, .jeju-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-.jeju-pair img, .jeju-gallery img { aspect-ratio: 4 / 3; object-fit: cover; }
-.jeju-process { color: #c9c3b6; padding-left: 1.4em; line-height: 1.8; margin: 0; }
-.jeju-process li + li { margin-top: 12px; }
-.jeju-process strong { color: #f2efe9; }
+.case-study-facts dt { color: #d9c18a; font-size: 13px; font-weight: 700; margin-bottom: 7px; }
+.case-study-facts dd { margin: 0; line-height: 1.6; }
+.case-study-content figure { margin: 0; min-width: 0; }
+.case-study-content figcaption { margin-top: 10px; color: #bdb5a7; font-size: 13px; line-height: 1.5; }
+.case-study-visual { display: block; width: 100%; border: 1px solid rgba(255,255,255,.13); border-radius: 16px; padding: 0; overflow: hidden; background: #141617; cursor: zoom-in; }
+.case-study-visual img { display: block; width: 100%; height: auto; }
+.case-study-cover img { max-height: 680px; object-fit: cover; }
+.case-study-content .case-study-part { margin-top: clamp(44px, 7vw, 86px); }
+.case-study-pair, .case-study-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.case-study-pair img, .case-study-gallery img { aspect-ratio: 4 / 3; object-fit: cover; }
+.case-study-process { color: #c9c3b6; padding-left: 1.4em; line-height: 1.8; margin: 0; }
+.case-study-process li + li { margin-top: 12px; }
+.case-study-process strong { color: #f2efe9; }
 #work { scroll-margin-top: 76px; }
 @media (max-width: 1024px) {
   .portfolio-hero { padding: 120px 28px 64px; }
@@ -279,12 +279,12 @@ h1[style*="clamp(52px"] { font-size: clamp(40px, 5vw, 72px) !important; line-hei
   .portfolio-hero h1 { font-size: clamp(32px, 8vw, 48px); }
   .portfolio-hero .hero-intro { font-size: 15px; margin-bottom: 19px; }
   .hero-project-caption { padding: 42px 16px 16px; }
-  .jeju-facts { grid-template-columns: 1fr 1fr; }
-  .jeju-facts > :last-child { grid-column: 1 / -1; }
+  .case-study-facts { grid-template-columns: 1fr 1fr; }
+  .case-study-facts > :last-child { grid-column: 1 / -1; }
 }
 @media (max-width: 480px) {
-  .jeju-pair { grid-template-columns: minmax(0, 1fr); }
-  .jeju-gallery { gap: 12px; }
+  .case-study-pair { grid-template-columns: minmax(0, 1fr); }
+  .case-study-gallery { gap: 12px; }
 }
 </style>
 <script>
@@ -822,7 +822,7 @@ a:hover { color:#eddcb0; }
   <!-- Hero -->
   <section class="portfolio-hero" aria-labelledby="portfolio-title">
     <div>
-      <div class="jeju-kicker">리테일 VMD · 오송이</div>
+      <div class="case-study-kicker">리테일 VMD · 오송이</div>
       <h1 id="portfolio-title">브랜드를 매장에서<br>경험할 수 있도록<br>디자인합니다.</h1>
       <p class="hero-intro">LG전자 플래그십과 리테일 매장에서 공간 콘셉트, 생활씬 연출, 프로모션 그래픽을 기획하고 현장 구현까지 맡아왔습니다.</p>
       <a href="#work" class="hero-work-link">주요 프로젝트 보기 →</a>
@@ -1040,41 +1040,41 @@ a:hover { color:#eddcb0; }
   <!-- Case study: JEJU Family Lounge -->
   <sc-if value="{{ showJeju }}" hint-placeholder-val="{{ false }}">
   <section id="case-jeju" style="padding:100px 56px 140px;" aria-labelledby="jeju-title">
-    <div class="jeju-content">
-      <div class="jeju-kicker">LG전자 베스트샵 제주본점 · 매장 공간 디자인</div>
+    <div class="case-study-content">
+      <div class="case-study-kicker">LG전자 베스트샵 제주본점 · 매장 공간 디자인</div>
       <h2 id="jeju-title">JEJU Family Lounge</h2>
-      <p class="jeju-summary">1층 유휴 공간을 자녀 동반 고객이 상담을 기다리며 머물 수 있는 라운지로 바꿨습니다. 제주 자연을 담은 포토존을 시작으로 놀이·독서와 가전 체험이 이어지도록 공간을 구성했습니다.</p>
+      <p class="case-study-summary">1층 유휴 공간을 자녀 동반 고객이 상담을 기다리며 머물 수 있는 라운지로 바꿨습니다. 제주 자연을 담은 포토존을 시작으로 놀이·독서와 가전 체험이 이어지도록 공간을 구성했습니다.</p>
 
-      <dl class="jeju-facts">
+      <dl class="case-study-facts">
         <div><dt>기간</dt><dd>2026년 7월 제안 · 10월 시공 완료</dd></div>
         <div><dt>프로젝트 소속</dt><dd>VMD Plus</dd></div>
         <div><dt>담당 범위</dt><dd>공간 콘셉트·구성 기획, 시뮬레이션 제안, 소품 선정, 견적·광고주 승인 조율, 현장 연출</dd></div>
       </dl>
 
       <figure>
-        <button type="button" class="jeju-visual jeju-cover" aria-label="완성된 포토존과 라운지 사진 확대" sc-camel-on-click="{{ openDone008 }}">
+        <button type="button" class="case-study-visual case-study-cover" aria-label="완성된 포토존과 라운지 사진 확대" sc-camel-on-click="{{ openDone008 }}">
           <img src="assets/1c956282.webp" alt="제주의 자연을 담은 포토존과 패밀리 라운지의 시공 완료 모습">
         </button>
         <figcaption>시공 완료 · 제주 자연 포토존에서 패밀리 라운지로 이어지는 공간</figcaption>
       </figure>
 
-      <div class="jeju-part">
+      <div class="case-study-part">
         <h3>고객이 대기하는 시간을 공간 체험으로</h3>
-        <p class="jeju-summary">상담을 기다리는 가족이 머물 만한 공간이 필요했습니다. 입구에서 포토존을 발견하고, 안쪽에서는 아이가 놀거나 책을 읽는 동안 보호자가 쉬며 가전을 살펴볼 수 있도록 두 구역을 연결했습니다.</p>
+        <p class="case-study-summary">상담을 기다리는 가족이 머물 만한 공간이 필요했습니다. 입구에서 포토존을 발견하고, 안쪽에서는 아이가 놀거나 책을 읽는 동안 보호자가 쉬며 가전을 살펴볼 수 있도록 두 구역을 연결했습니다.</p>
       </div>
 
-      <div class="jeju-part">
+      <div class="case-study-part">
         <h3>제주 돌담을 모티브로 만든 포토존</h3>
-        <p class="jeju-summary">기존 벽면에 현무암 질감, 제주 식재, 돌하르방 오브제를 배치했습니다. 따뜻한 조명과 ‘BEST SHOP in JEJU’ 사인으로 매장 안에서 제주본점임을 드러내는 촬영 지점을 만들었습니다.</p>
-        <div class="jeju-pair">
+        <p class="case-study-summary">기존 벽면에 현무암 질감, 제주 식재, 돌하르방 오브제를 배치했습니다. 따뜻한 조명과 ‘BEST SHOP in JEJU’ 사인으로 매장 안에서 제주본점임을 드러내는 촬영 지점을 만들었습니다.</p>
+        <div class="case-study-pair">
           <figure>
-            <button type="button" class="jeju-visual" aria-label="포토존 제안 시안 확대" sc-camel-on-click="{{ openJeju4 }}">
+            <button type="button" class="case-study-visual" aria-label="포토존 제안 시안 확대" sc-camel-on-click="{{ openJeju4 }}">
               <img src="assets/36a841c7.webp" alt="현무암 아트월과 조명 사인을 적용한 포토존 시뮬레이션" loading="lazy">
             </button>
             <figcaption>제안 시안 · 현무암 아트월, 식재, 조명 사인</figcaption>
           </figure>
           <figure>
-            <button type="button" class="jeju-visual" aria-label="포토존 완성 사진 확대" sc-camel-on-click="{{ openDone002 }}">
+            <button type="button" class="case-study-visual" aria-label="포토존 완성 사진 확대" sc-camel-on-click="{{ openDone002 }}">
               <img src="assets/b6231e94.webp" alt="현장 시공 후 제주 포토존을 정면에서 촬영한 사진" loading="lazy">
             </button>
             <figcaption>시공 완료 · 포토존 정면</figcaption>
@@ -1082,18 +1082,18 @@ a:hover { color:#eddcb0; }
         </div>
       </div>
 
-      <div class="jeju-part">
+      <div class="case-study-part">
         <h3>놀이·독서와 제품 체험이 이어지는 라운지</h3>
-        <p class="jeju-summary">따뜻한 중성색과 자연스러운 소재를 바탕으로 놀이 공간, 서가, 좌석을 배치했습니다. 스타일러와 스탠바이미 등 가전은 라운지 안에 배치해 고객이 머무는 동안 자연스럽게 살펴볼 수 있도록 구성했습니다.</p>
-        <div class="jeju-pair">
+        <p class="case-study-summary">따뜻한 중성색과 자연스러운 소재를 바탕으로 놀이 공간, 서가, 좌석을 배치했습니다. 스타일러와 스탠바이미 등 가전은 라운지 안에 배치해 고객이 머무는 동안 자연스럽게 살펴볼 수 있도록 구성했습니다.</p>
+        <div class="case-study-pair">
           <figure>
-            <button type="button" class="jeju-visual" aria-label="라운지 제안 시안 확대" sc-camel-on-click="{{ openLoungePlay }}">
+            <button type="button" class="case-study-visual" aria-label="라운지 제안 시안 확대" sc-camel-on-click="{{ openLoungePlay }}">
               <img src="assets/85d4f2ef.webp" alt="플레이존과 북카페형 라운지의 가구 배치 시뮬레이션" loading="lazy">
             </button>
             <figcaption>제안 시안 · 놀이 공간과 북카페형 라운지</figcaption>
           </figure>
           <figure>
-            <button type="button" class="jeju-visual" aria-label="라운지 완성 사진 확대" sc-camel-on-click="{{ openDone007 }}">
+            <button type="button" class="case-study-visual" aria-label="라운지 완성 사진 확대" sc-camel-on-click="{{ openDone007 }}">
               <img src="assets/630f3553.webp" alt="가구와 소품 설치를 마친 제주 패밀리 라운지 전경" loading="lazy">
             </button>
             <figcaption>시공 완료 · 패밀리 라운지 전경</figcaption>
@@ -1101,38 +1101,38 @@ a:hover { color:#eddcb0; }
         </div>
       </div>
 
-      <div class="jeju-part">
+      <div class="case-study-part">
         <h3>제안에서 제작·현장 연출까지</h3>
-        <ol class="jeju-process">
+        <ol class="case-study-process">
           <li><strong>공간 구성과 시안 제안</strong> · 포토존과 라운지의 동선을 잡고 배치와 소재를 시안에 정리했습니다.</li>
           <li><strong>소품 선정과 승인 조율</strong> · 콘셉트에 맞는 소품을 선정하고 견적과 광고주 승인을 조율했습니다.</li>
           <li><strong>시공과 현장 연출</strong> · 포토월은 구조 프레임과 기반 패널, 아트월, 사인, 식재·오브제 순으로 구현했습니다. 2026년 10월 현장 연출을 마쳤습니다.</li>
         </ol>
       </div>
 
-      <div class="jeju-part">
+      <div class="case-study-part">
         <h3>완성 공간 디테일</h3>
-        <div class="jeju-gallery">
+        <div class="case-study-gallery">
           <figure>
-            <button type="button" class="jeju-visual" aria-label="플레이 라운지 사진 확대" sc-camel-on-click="{{ openDone010 }}">
+            <button type="button" class="case-study-visual" aria-label="플레이 라운지 사진 확대" sc-camel-on-click="{{ openDone010 }}">
               <img src="assets/de9797a9.webp" alt="제주본점 플레이 라운지" loading="lazy">
             </button>
             <figcaption>플레이 라운지</figcaption>
           </figure>
           <figure>
-            <button type="button" class="jeju-visual" aria-label="북카페 서가 사진 확대" sc-camel-on-click="{{ openDone006 }}">
+            <button type="button" class="case-study-visual" aria-label="북카페 서가 사진 확대" sc-camel-on-click="{{ openDone006 }}">
               <img src="assets/35f7213e.webp" alt="패밀리 라운지 북카페의 서가" loading="lazy">
             </button>
             <figcaption>북카페 서가</figcaption>
           </figure>
           <figure>
-            <button type="button" class="jeju-visual" aria-label="매장 입구 동선 사진 확대" sc-camel-on-click="{{ openDone001 }}">
+            <button type="button" class="case-study-visual" aria-label="매장 입구 동선 사진 확대" sc-camel-on-click="{{ openDone001 }}">
               <img src="assets/123ad4b4.webp" alt="매장 입구에서 바라본 포토존과 라운지" loading="lazy">
             </button>
             <figcaption>매장 입구에서 본 포토존과 라운지</figcaption>
           </figure>
           <figure>
-            <button type="button" class="jeju-visual" aria-label="라운지 가전 체험 공간 사진 확대" sc-camel-on-click="{{ openDone012 }}">
+            <button type="button" class="case-study-visual" aria-label="라운지 가전 체험 공간 사진 확대" sc-camel-on-click="{{ openDone012 }}">
               <img src="assets/61b84e0b.webp" alt="가전 체험을 위해 제품을 배치한 라운지" loading="lazy">
             </button>
             <figcaption>라운지 가전 체험 공간</figcaption>
@@ -1144,15 +1144,101 @@ a:hover { color:#eddcb0; }
   </sc-if>
   <!-- Case study: Dongdaemun -->
   <sc-if value="{{ showDdm }}" hint-placeholder-val="{{ false }}">
-  <section id="case-ddm" style="padding:100px 56px 140px;">
-    <div style="display:flex; align-items:baseline; gap:16px; margin-bottom:16px;"><div style="font-family:'Manrope'; font-weight:800; font-size:15px; color:#d9c18a; letter-spacing:0.08em;">CASE 03</div><div style="height:1px; width:40px; background:#d9c18a;"></div><div style="font-size:13px; font-weight:600; letter-spacing:0.18em; color:#d9c18a; text-transform:uppercase;">Props Styling · Urgent Request</div></div>
-    <h2 style="font-family:'Manrope'; font-weight:800; font-size:clamp(30px,3.6vw,44px); margin:0 0 16px; letter-spacing:-0.01em;">동대문점 구독존 및 생활씬 공간 소품 기획·연출</h2>
-    <div style="display:flex; gap:24px; flex-wrap:wrap; color:#a9a294; font-size:14.5px; margin-bottom:40px;"><span>LG 베스트샵 동대문점 1층</span><span style="color:#5c5648;">·</span><span>소품 제안 · 구매 · 현장 연출</span></div>
-    <p style="color:#c9c3b6; font-size:15.5px; line-height:1.85; margin:0 0 64px; max-width:980px; text-wrap:pretty;">LG전자 매장 1층에 스타벅스를 시범 입점시키면서, 카페를 오가는 고객에게 LG전자 구독 서비스를 자연스럽게 노출하기 위해 구독존을 조성했습니다. 긴급하게 요청된 소품 연출을 받아, 구독존과 생활씬 공간의 톤에 맞는 소품을 제안하고 현장 연출까지 완료했습니다.</p>
-    <div style="margin-bottom:80px;"><div style="font-size:13px; font-weight:600; letter-spacing:0.14em; color:#d9c18a; margin-bottom:14px; text-transform:uppercase;">Scope</div><div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px;"><div style="background:#141617; border:1px solid rgba(255,255,255,0.07); border-radius:16px; padding:24px;"><div style="font-family:'Manrope'; font-weight:700; font-size:15px; color:#d9c18a; margin-bottom:8px;">공간 톤 분석</div><div style="font-size:13.5px; color:#a9a294; line-height:1.65;">우드·웜 뉴트럴 톤의 구독존 집기에 맞춘 소품 방향 설정</div></div><div style="background:#141617; border:1px solid rgba(255,255,255,0.07); border-radius:16px; padding:24px;"><div style="font-family:'Manrope'; font-weight:700; font-size:15px; color:#d9c18a; margin-bottom:8px;">소품 제안</div><div style="font-size:13.5px; color:#a9a294; line-height:1.65;">존별 생활씬을 구성하는 소품 리스트 기획 및 제안</div></div><div style="background:#141617; border:1px solid rgba(255,255,255,0.07); border-radius:16px; padding:24px;"><div style="font-family:'Manrope'; font-weight:700; font-size:15px; color:#d9c18a; margin-bottom:8px;">긴급 일정 대응</div><div style="font-size:13.5px; color:#a9a294; line-height:1.65;">짧은 일정 안에 소품 선정·구매 진행</div></div><div style="background:#141617; border:1px solid rgba(255,255,255,0.07); border-radius:16px; padding:24px;"><div style="font-family:'Manrope'; font-weight:700; font-size:15px; color:#d9c18a; margin-bottom:8px;">현장 연출</div><div style="font-size:13.5px; color:#a9a294; line-height:1.65;">구독존·생활씬 공간 소품 배치 및 연출 완료</div></div></div></div>
-    <div><div style="font-size:13px; font-weight:600; letter-spacing:0.14em; color:#d9c18a; margin-bottom:14px; text-transform:uppercase;">Installation View</div><h3 style="font-family:'Manrope'; font-weight:700; font-size:22px; margin:0 0 28px; letter-spacing:-0.01em;">현장 사진</h3>
-      <div style="display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-bottom:14px;"><div style="grid-column: span 2; grid-row: span 2; aspect-ratio:auto; aspect-ratio:4/3; border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,0.08);"><img src="assets/ae9c0f3e.webp" alt="LG전자 구독 존 정면" style="width:100%; height:100%; object-fit:cover; display:block; cursor:zoom-in;" sc-camel-on-click="{{ openDdm016 }}"></div><div style="aspect-ratio:4/3; border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,0.08);"><img src="assets/c7bb697f.webp" alt="구독존 전경" style="width:100%; height:100%; object-fit:cover; display:block; cursor:zoom-in;" sc-camel-on-click="{{ openDdm028 }}"></div><div style="aspect-ratio:4/3; border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,0.08);"><img src="assets/7345cfb9.webp" alt="스타벅스 동선과 이어지는 구독존" style="width:100%; height:100%; object-fit:cover; display:block; cursor:zoom-in;" sc-camel-on-click="{{ openDdm013 }}"></div></div>
-      <div style="display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px;"><div style="aspect-ratio:4/3; border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,0.08);"><img src="assets/470de88b.webp" alt="키친 생활씬" style="width:100%; height:100%; object-fit:cover; display:block; cursor:zoom-in;" sc-camel-on-click="{{ openDdm018 }}"></div><div style="aspect-ratio:4/3; border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,0.08);"><img src="assets/134dc647.webp" alt="올레드 TV 거실씬" style="width:100%; height:100%; object-fit:cover; display:block; cursor:zoom-in;" sc-camel-on-click="{{ openDdm015 }}"></div><div style="aspect-ratio:4/3; border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,0.08);"><img src="assets/265550a2.webp" alt="워시타워·드레스룸 생활씬" style="width:100%; height:100%; object-fit:cover; display:block; cursor:zoom-in;" sc-camel-on-click="{{ openDdm024 }}"></div><div style="aspect-ratio:4/3; border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,0.08);"><img src="assets/ccc06ab4.webp" alt="키친 아일랜드 생활씬" style="width:100%; height:100%; object-fit:cover; display:block; cursor:zoom-in;" sc-camel-on-click="{{ openDdm019 }}"></div><div style="aspect-ratio:4/3; border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,0.08);"><img src="assets/311bf471.webp" alt="스타벅스 앞 스탠바이미 존" style="width:100%; height:100%; object-fit:cover; display:block; cursor:zoom-in;" sc-camel-on-click="{{ openDdm012 }}"></div><div style="aspect-ratio:4/3; border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,0.08);"><img src="assets/63fc4c60.webp" alt="로봇청소기 케어 서비스" style="width:100%; height:100%; object-fit:cover; display:block; cursor:zoom-in;" sc-camel-on-click="{{ openDdm021 }}"></div></div>
+  <section id="case-ddm" style="padding:100px 56px 140px;" aria-labelledby="ddm-title">
+    <div class="case-study-content">
+      <div class="case-study-kicker">LG전자 베스트샵 동대문점 · 리테일 VMD</div>
+      <h2 id="ddm-title">동대문점 구독존·생활씬 연출</h2>
+      <p class="case-study-summary">카페를 오가는 고객이 LG전자 구독 서비스와 가전의 사용 장면을 자연스럽게 접할 수 있도록 매장 1층을 연출했습니다. 기존 우드 집기의 톤에 맞춰 주방, 거실, 드레스룸에 어울리는 생활 소품을 제안하고 현장에 배치했습니다.</p>
+
+      <dl class="case-study-facts">
+        <div><dt>프로젝트</dt><dd>2026년 · VMD Plus</dd></div>
+        <div><dt>공간</dt><dd>LG전자 베스트샵 동대문점 1층</dd></div>
+        <div><dt>담당 범위</dt><dd>공간 톤 분석, 존별 소품 리스트 제안, 소품 선정·구매, 현장 배치·연출</dd></div>
+      </dl>
+
+      <figure>
+        <button type="button" class="case-study-visual case-study-cover" aria-label="동대문점 구독존 완성 사진 확대" sc-camel-on-click="{{ openDdm016 }}">
+          <img src="assets/ae9c0f3e.webp" alt="우드 집기에 가전과 생활 소품을 함께 배치한 동대문점 구독존 정면">
+        </button>
+        <figcaption>현장 연출 완료 · LG전자 구독존 정면</figcaption>
+      </figure>
+
+      <div class="case-study-part">
+        <h3>카페를 오가는 길에서 만나는 가전 구독</h3>
+        <p class="case-study-summary">스타벅스 시범 입점에 맞춰 카페를 찾는 고객에게 가전 구독을 보여줄 접점이 필요했습니다. 카페 앞 스탠바이미 전시와 인접한 구독존이 동선에서 보이도록 구성된 공간을 바탕으로, 우드 집기와 따뜻한 중성색에 어울리는 소품의 색과 소재를 정했습니다.</p>
+        <div class="case-study-pair">
+          <figure>
+            <button type="button" class="case-study-visual" aria-label="스타벅스 앞 스탠바이미 전시 사진 확대" sc-camel-on-click="{{ openDdm012 }}">
+              <img src="assets/311bf471.webp" alt="동대문점 스타벅스 좌석 앞에서 보이는 스탠바이미 전시" loading="lazy">
+            </button>
+            <figcaption>카페 앞 · 스타벅스 좌석과 스탠바이미 전시</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="case-study-visual" aria-label="카페에서 구독존으로 이어지는 동선 사진 확대" sc-camel-on-click="{{ openDdm013 }}">
+              <img src="assets/7345cfb9.webp" alt="스타벅스 쪽에서 매장 구독존으로 이어지는 통로" loading="lazy">
+            </button>
+            <figcaption>매장 통로 · 카페에서 구독존으로 이어지는 동선</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="case-study-part">
+        <h3>가전을 주방·거실·드레스룸의 사용 장면으로</h3>
+        <p class="case-study-summary">공간마다 고객이 제품을 사용하는 순간을 떠올릴 수 있도록 소품을 골랐습니다. 주방에는 식기와 조리 소품을, 드레스룸에는 의류와 접은 패브릭을 배치했습니다. 거실은 TV 주변 선반에 식물과 오브제를 더해 생활 공간의 분위기를 살렸습니다.</p>
+        <div class="case-study-pair">
+          <figure>
+            <button type="button" class="case-study-visual" aria-label="주방 생활씬 사진 확대" sc-camel-on-click="{{ openDdm018 }}">
+              <img src="assets/470de88b.webp" alt="주방 가전 옆 선반과 조리대에 식기와 소품을 배치한 모습" loading="lazy">
+            </button>
+            <figcaption>주방 · 빌트인 가전과 식기·조리 소품</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="case-study-visual" aria-label="올레드 TV 거실 생활씬 사진 확대" sc-camel-on-click="{{ openDdm015 }}">
+              <img src="assets/134dc647.webp" alt="올레드 TV와 주변 선반을 식물과 오브제로 연출한 거실" loading="lazy">
+            </button>
+            <figcaption>거실 · 올레드 TV와 장식 선반</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="case-study-visual" aria-label="워시타워 드레스룸 생활씬 사진 확대" sc-camel-on-click="{{ openDdm024 }}">
+              <img src="assets/265550a2.webp" alt="워시타워 옆에 의류와 패브릭을 배치한 드레스룸" loading="lazy">
+            </button>
+            <figcaption>드레스룸 · 워시타워와 의류·패브릭</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="case-study-visual" aria-label="키친 아일랜드 생활씬 사진 확대" sc-camel-on-click="{{ openDdm019 }}">
+              <img src="assets/ccc06ab4.webp" alt="가전과 아일랜드가 마주 보는 주방 생활씬 전경" loading="lazy">
+            </button>
+            <figcaption>키친 아일랜드 · 가전과 조리 공간이 함께 보이는 전경</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="case-study-part">
+        <h3>소품 제안에서 현장 연출까지</h3>
+        <ol class="case-study-process">
+          <li><strong>공간 톤 분석</strong> · 기존 우드 집기와 따뜻한 중성색을 기준으로 소품의 톤을 정했습니다.</li>
+          <li><strong>존별 소품 제안·구매</strong> · 주방, 거실, 드레스룸별로 소품 목록을 제안하고 짧은 일정 안에 필요한 소품을 선정해 구매했습니다.</li>
+          <li><strong>현장 배치</strong> · 구독존과 생활씬의 집기, 선반, 조리대에 소품을 배치해 연출을 마쳤습니다.</li>
+        </ol>
+      </div>
+
+      <div class="case-study-part">
+        <h3>구독 서비스 전시 디테일</h3>
+        <div class="case-study-pair">
+          <figure>
+            <button type="button" class="case-study-visual" aria-label="동대문점 구독존 전경 사진 확대" sc-camel-on-click="{{ openDdm028 }}">
+              <img src="assets/c7bb697f.webp" alt="가전과 서비스 안내를 함께 배치한 동대문점 구독존 전경" loading="lazy">
+            </button>
+            <figcaption>구독존 전경 · 제품과 서비스 안내를 함께 배치한 모습</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="case-study-visual" aria-label="로봇청소기 케어 서비스 사진 확대" sc-camel-on-click="{{ openDdm021 }}">
+              <img src="assets/63fc4c60.webp" alt="로봇청소기와 케어 서비스 안내가 있는 전시대" loading="lazy">
+            </button>
+            <figcaption>로봇청소기 · 제품 옆 케어 서비스 안내</figcaption>
+          </figure>
+        </div>
+      </div>
     </div>
   </section>
   </sc-if>
@@ -1627,7 +1713,7 @@ class Component extends DCLogic {
       marqueeItems: (() => { const b = ['AUTOCAD','PHOTOSHOP','ILLUSTRATOR','전산응용건축제도기능사','컴퓨터그래픽스운용기능사','LG전자','HSAD','VMD-PLUS']; return b.concat(b); })(),
       projects: this.decorate([
         { tag: 'Space Planning', client: 'LG전자 베스트샵 제주본점', title: 'JEJU Family Lounge', year: '2026', desc: '1층 유휴 공간을 제주 자연 포토존과 플레이·북카페 라운지로 재구성. 기획부터 2026년 10월 시공 완료까지.', placeholder: '시공 완료 사진', chips: ['공간 기획','동선 설계','현장 연출'], image: 'assets/jeju-done-008.jpg', onClick: () => this.openCase('jeju') },
-        { tag: 'Styling', client: 'LG전자 베스트샵 동대문점', title: '구독존·생활씬 소품 연출', year: '2026', desc: '스타벅스 시범 입점에 맞춘 구독존 노출 강화. 긴급 소품 연출 요청을 제안부터 현장 연출까지 완료.', placeholder: 'STORE PHOTO', chips: ['Props','구독존','긴급 대응'], image: 'assets/ddm-016.jpg', onClick: () => this.openCase('ddm') },
+        { tag: 'Styling', client: 'LG전자 베스트샵 동대문점', title: '구독존·생활씬 소품 연출', year: '2026', desc: '카페를 오가는 고객이 가전 구독을 접하도록 주방·거실·드레스룸의 생활씬을 구성하고, 소품 제안부터 현장 연출까지 진행.', placeholder: '현장 연출 완료', chips: ['구독존','생활씬','소품 기획'], image: 'assets/ddm-016.jpg', onClick: () => this.openCase('ddm') },
         { tag: 'Event', client: '롯데하이마트', title: 'LG전자 행사 연출', year: '2026', desc: '행사존 연출 아이템 기획 및 시안 작업, 평형대별 조성안 하이마트 56개점 배포, 현장 연출 및 점검.', placeholder: 'EVENT ZONE\n1600×1200', chips: ['Event','56개점','연출 및 점검'], image: 'assets/himart-thumb.jpg', onClick: () => this.openCase('himart') },
         { tag: 'Flagship', client: 'LG전자 플래그십 D5(강남)', title: '플래그십 D5 정기 관리', year: '2023–현재', desc: 'LG전자 최상위 프리미엄 매장인 플래그십 D5의 층별 진열·연출을 주기적으로 관리하고 임원 방문에 대응.', placeholder: 'STORE PHOTO\n1600×1200', chips: ['Flagship','정기 관리','임원 방문'], image: 'assets/d5-4f-magnitlounge-v1.webp', onClick: () => this.openCase('d5') },
         { tag: 'Premium', client: 'LG전자 베스트샵 서초본점', title: '임원 방문 대비 매장 프리미엄화', year: '2026', desc: '임원 방문에 맞춰 TV·SIGNATURE·구독·웨딩 존 등 전 매장을 점검하고, 프리미엄 브랜드 경험이 이어지도록 연출을 정비.', placeholder: 'STORE PHOTO', chips: ['매장 점검','존별 연출','임원 방문'], image: 'assets/seocho-tv-v1.webp', onClick: () => this.openCase('seocho') },
