@@ -83,28 +83,7 @@ img { max-width: 100%; }
 #case-int .d5-snav:hover { border-color:#d9c18a; color:#d9c18a; }
 @media (max-width: 760px) { #case-int .d5-nav { width:34px; height:34px; font-size:20px; } #case-int .d5-thumb { width:110px; } #case-int .d5-snav { display:none; } }
 @media (max-width: 1180px) { .sc-br { display:none; } }
-#case-seocho .sc-group { margin-bottom: 72px; }
-#case-seocho .sc-head { display:flex; gap:20px; align-items:flex-start; margin-bottom:22px; padding-top:22px; border-top:1px solid rgba(255,255,255,0.08); }
-#case-seocho .sc-num { font-family:'Manrope'; font-weight:800; font-size:28px; color:#d9c18a; line-height:1; }
-#case-seocho .sc-en { font-size:12px; font-weight:600; letter-spacing:0.16em; color:#8a8378; margin-bottom:6px; }
-#case-seocho .sc-ko { font-family:'Manrope'; font-weight:700; font-size:19px; color:#f2efe9; margin-bottom:6px; }
-#case-seocho .sc-desc { font-size:14px; color:#a9a294; line-height:1.6; }
-#case-seocho .sc-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
-#case-seocho .sc-grid.sc-two { grid-template-columns:repeat(2,minmax(0,1fr)); }
-#case-seocho .sc-tile { position:relative; aspect-ratio:4/3; border-radius:14px; overflow:hidden; cursor:zoom-in; background:#141617; }
-#case-seocho .sc-tile.sc-big { grid-column:span 2; grid-row:span 2; aspect-ratio:auto; }
-#case-seocho .sc-tile img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s cubic-bezier(.16,1,.3,1); }
-#case-seocho .sc-tile:hover img { transform:scale(1.04); }
-#case-seocho .sc-tile::after { content:''; position:absolute; inset:auto 0 0 0; height:45%; background:linear-gradient(transparent, rgba(8,9,10,0.75)); pointer-events:none; }
-#case-seocho .sc-cap { position:absolute; left:14px; bottom:12px; z-index:1; font-size:13px; font-weight:600; color:#f2efe9; letter-spacing:0.01em; }
-@media (min-width: 761px) { #case-seocho .sc-grid:not(.sc-two) .sc-tile:last-child:nth-child(5) { grid-column:span 2; aspect-ratio:auto; } }
-@media (max-width: 760px) {
-  #case-seocho .sc-grid { grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:8px; }
-  #case-seocho .sc-tile.sc-big { grid-row:auto; aspect-ratio:16/10; }
-  #case-seocho .sc-group { margin-bottom:52px; }
-  #case-seocho .sc-cap { font-size:12px; left:10px; bottom:8px; }
-  #case-seocho .sc-grid:not(.sc-two) .sc-tile:last-child:nth-child(even) { grid-column:span 2; aspect-ratio:16/10; }
-}
+
 p[style*="white-space: nowrap"] { white-space: normal !important; }
 #about > div[style*="max-width: 1100px"] { max-width: none !important; }
 @media (min-width: 1180px) { #about > div > p { white-space: nowrap; } }
@@ -222,16 +201,22 @@ h1[style*="clamp(52px"] { font-size: clamp(40px, 5vw, 72px) !important; line-hei
 .case-study-process strong { color: #f2efe9; }
 
 
-.d5-photo-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
-.d5-photo-grid img { aspect-ratio:4 / 3; object-fit:cover; }
-.d5-floor-case { margin-top:36px; padding-top:26px; border-top:1px solid rgba(255,255,255,.12); }
-.d5-floor-case h4 { margin:0 0 12px; color:#f2efe9; font-size:clamp(19px,2vw,26px); }
-.d5-more-photos { margin-top:18px; }
-.d5-more-photos summary { width:fit-content; padding:5px 0; color:#d9c18a; font-size:14px; cursor:pointer; }
-.d5-more-photos summary:focus-visible { outline:2px solid #d9c18a; outline-offset:3px; }
-.d5-more-photos .d5-photo-grid { margin-top:16px; }
-@media (max-width:760px) { .d5-photo-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; } }
-@media (max-width:480px) { .d5-photo-grid { grid-template-columns:minmax(0,1fr); } }
+.case-study-photo-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.case-study-photo-grid img { aspect-ratio:4 / 3; object-fit:cover; }
+.case-study-area { margin-top:36px; padding-top:26px; border-top:1px solid rgba(255,255,255,.12); }
+.case-study-area h4 { margin:0 0 12px; color:#f2efe9; font-size:clamp(19px,2vw,26px); }
+.case-study-more-photos { margin-top:18px; }
+.case-study-more-photos summary { width:fit-content; padding:5px 0; color:#d9c18a; font-size:14px; cursor:pointer; }
+.case-study-more-photos summary:focus-visible { outline:2px solid #d9c18a; outline-offset:3px; }
+.case-study-more-photos .case-study-photo-grid { margin-top:16px; }
+@media (max-width:760px) { .case-study-photo-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; } }
+@media (max-width:480px) { .case-study-photo-grid { grid-template-columns:minmax(0,1fr); } }
+
+.seocho-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 22px; margin:0 0 20px; }
+.seocho-actions div { padding:14px 16px; border-left:2px solid #d9c18a; background:#141617; }
+.seocho-actions dt { color:#d9c18a; font-size:13px; font-weight:700; margin-bottom:6px; }
+.seocho-actions dd { margin:0; color:#c9c3b6; line-height:1.65; font-size:14px; }
+@media (max-width:620px) { .seocho-actions { grid-template-columns:minmax(0,1fr); } }
 .himart-overview img { aspect-ratio:16 / 10; object-fit:contain; }
 .himart-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
 .himart-tier { min-width:0; background:#141617; border:1px solid rgba(255,255,255,.13); border-radius:16px; overflow:hidden; }
@@ -1210,14 +1195,65 @@ a:hover { color:#eddcb0; }
   </sc-if>
   <!-- Case study: Seocho -->
   <sc-if value="{{ showSeocho }}" hint-placeholder-val="{{ false }}">
-  <section id="case-seocho" style="padding:100px 56px 140px;">
-    <div style="display:flex; align-items:baseline; gap:16px; margin-bottom:16px;"><div style="font-family:'Manrope'; font-weight:800; font-size:15px; color:#d9c18a; letter-spacing:0.08em;">CASE 04</div><div style="height:1px; width:40px; background:#d9c18a;"></div><div style="font-size:13px; font-weight:600; letter-spacing:0.18em; color:#d9c18a; text-transform:uppercase;">Premium Store · Executive Visit</div></div>
-    <h2 style="font-family:'Manrope'; font-weight:800; font-size:clamp(30px,3.6vw,44px); margin:0 0 16px; letter-spacing:-0.01em;">서초본점 임원 방문 대비 매장 프리미엄화</h2>
-    <div style="display:flex; gap:24px; flex-wrap:wrap; color:#a9a294; font-size:14.5px; margin-bottom:40px;"><span>LG전자 베스트샵 서초본점</span><span style="color:#5c5648;">·</span><span>2026년 10월</span><span style="color:#5c5648;">·</span><span>매장 점검 · 존별 연출</span></div>
-    <p style="color:#c9c3b6; font-size:15.5px; line-height:1.85; margin:0 0 64px; max-width:none; text-wrap:pretty;">임원 방문을 앞두고 서초본점 전 매장을 점검하고 TV·LG SIGNATURE·DIOS·구독·웨딩 등 주요 존의 연출을 정비했습니다.<br class="sc-br"> 제품 진열과 POP, 소품, 동선을 프리미엄 브랜드 톤에 맞춰 다듬어, 고객이 매장을 걷는 동안 하나의 브랜드 경험으로 이어지도록 했습니다.</p>
-    <div style="margin-bottom:80px;"><div style="font-size:13px; font-weight:600; letter-spacing:0.14em; color:#d9c18a; margin-bottom:14px; text-transform:uppercase;">Scope</div><div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px;"><div style="padding:22px; background:#141617; border:1px solid rgba(255,255,255,0.07); border-radius:16px;"><div style="font-family:'Manrope'; font-weight:700; font-size:15px; color:#d9c18a; margin-bottom:8px;">매장 점검</div><div style="font-size:14px; color:#a9a294; line-height:1.7;">방문 동선 기준으로 전 층 진열·POP·사인 상태를 점검하고 보완 사항 정리</div></div><div style="padding:22px; background:#141617; border:1px solid rgba(255,255,255,0.07); border-radius:16px;"><div style="font-family:'Manrope'; font-weight:700; font-size:15px; color:#d9c18a; margin-bottom:8px;">TV·올레드존</div><div style="font-size:14px; color:#a9a294; line-height:1.7;">Micro RGB·올레드 AI 벽면, 스탠드존, 화질 체험존을 이어 프리미엄 TV 체험 구성</div></div><div style="padding:22px; background:#141617; border:1px solid rgba(255,255,255,0.07); border-radius:16px;"><div style="font-family:'Manrope'; font-weight:700; font-size:15px; color:#d9c18a; margin-bottom:8px;">LG SIGNATURE존</div><div style="font-size:14px; color:#a9a294; line-height:1.7;">블랙 스톤 월 공간에 초프리미엄 라인업을 정돈해 브랜드 최상위 경험 강조</div></div><div style="padding:22px; background:#141617; border:1px solid rgba(255,255,255,0.07); border-radius:16px;"><div style="font-family:'Manrope'; font-weight:700; font-size:15px; color:#d9c18a; margin-bottom:8px;">구독·웨딩존</div><div style="font-size:14px; color:#a9a294; line-height:1.7;">구독 전문케어 POP 정렬과 웨딩 구독 패키지 플라워·소품 연출로 입구 시선 집중</div></div></div></div>
-    <div><div style="font-size:13px; font-weight:600; letter-spacing:0.14em; color:#d9c18a; margin-bottom:14px; text-transform:uppercase;">Installation View</div><h3 style="font-family:'Manrope'; font-weight:700; font-size:22px; margin:0 0 40px; letter-spacing:-0.01em;">현장 사진</h3><div class="sc-group"><div class="sc-head"><span class="sc-num">01</span><div><div class="sc-en">TV · OLED</div><div class="sc-ko">TV·올레드존</div><div class="sc-desc">Micro RGB·올레드 AI 벽면에서 스탠드존·화질 체험존·라운지, 스탠바이미 플랜트월로 이어지는 TV 체험 공간</div></div></div><div class="sc-grid"><div class="sc-tile sc-big" sc-camel-on-click="{{ openSc1 }}"><img src="assets/seocho-tv-v1.webp" alt="TV존 전경" loading="lazy"><span class="sc-cap">TV존 전경</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc6 }}"><img src="assets/seocho-oledstand-v1.webp" alt="올레드 스탠드존" loading="lazy"><span class="sc-cap">올레드 스탠드존</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc2 }}"><img src="assets/seocho-tvwall-v1.webp" alt="TV존 코너" loading="lazy"><span class="sc-cap">TV존 코너</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc8 }}"><img src="assets/seocho-picture-v1.webp" alt="화질 체험존" loading="lazy"><span class="sc-cap">화질 체험존</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc7 }}"><img src="assets/seocho-lounge-v1.webp" alt="올레드 라운지" loading="lazy"><span class="sc-cap">올레드 라운지</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc22 }}"><img src="assets/seocho-standbyme-v1.webp" alt="스탠바이미 플랜트월" loading="lazy"><span class="sc-cap">스탠바이미 플랜트월</span></div></div></div><div class="sc-group"><div class="sc-head"><span class="sc-num">02</span><div><div class="sc-en">LG SIGNATURE</div><div class="sc-ko">LG SIGNATURE존</div><div class="sc-desc">스톤 월과 대형 식재로 공간을 전환하고, 냉장고·와인셀러 내부를 열어 초프리미엄 라인업을 시연</div></div></div><div class="sc-grid"><div class="sc-tile sc-big" sc-camel-on-click="{{ openSc19 }}"><img src="assets/seocho-sig-front-v1.webp" alt="SIGNATURE 라인업 정면" loading="lazy"><span class="sc-cap">SIGNATURE 라인업 정면</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc3 }}"><img src="assets/seocho-evo-v1.webp" alt="올레드 evo·LG SIGNATURE 연결 동선" loading="lazy"><span class="sc-cap">TV존에서 이어지는 SIGNATURE 동선</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc4 }}"><img src="assets/seocho-sigentry-v1.webp" alt="LG SIGNATURE 진입부" loading="lazy"><span class="sc-cap">SIGNATURE 진입부</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc5 }}"><img src="assets/seocho-signature-v1.webp" alt="LG SIGNATURE 존" loading="lazy"><span class="sc-cap">SIGNATURE 라인업</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc20 }}"><img src="assets/seocho-sig-fridge-v1.webp" alt="냉장고 내부 연출" loading="lazy"><span class="sc-cap">냉장고 내부 연출</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc21 }}"><img src="assets/seocho-sig-wine-v1.webp" alt="와인셀러 오픈 연출" loading="lazy"><span class="sc-cap">와인셀러 오픈 연출</span></div></div></div><div class="sc-group"><div class="sc-head"><span class="sc-num">03</span><div><div class="sc-en">DIOS · KITCHEN</div><div class="sc-ko">DIOS·주방존</div><div class="sc-desc">DIOS 냉장고·김치냉장고·정수기 라인업부터 와인셀러, 전자레인지·키친 아일랜드까지 주방가전 연출</div></div></div><div class="sc-grid"><div class="sc-tile sc-big" sc-camel-on-click="{{ openSc24 }}"><img src="assets/seocho-dios-hall-v1.webp" alt="DIOS 김치냉장고·정수기존" loading="lazy"><span class="sc-cap">DIOS 김치냉장고·정수기존</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc12 }}"><img src="assets/seocho-dios-detail-v1.webp" alt="DIOS 냉장고 내부 연출" loading="lazy"><span class="sc-cap">내부 연출</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc10 }}"><img src="assets/seocho-stem-v1.webp" alt="DIOS STEM 라인업" loading="lazy"><span class="sc-cap">STEM 라인업</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc23 }}"><img src="assets/seocho-microwave-v1.webp" alt="전자레인지·오븐존" loading="lazy"><span class="sc-cap">전자레인지·오븐존</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc13 }}"><img src="assets/seocho-wine-v1.webp" alt="DIOS 와인셀러존" loading="lazy"><span class="sc-cap">와인셀러존</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc25 }}"><img src="assets/seocho-island-v1.webp" alt="키친 아일랜드존" loading="lazy"><span class="sc-cap">키친 아일랜드존</span></div></div></div><div class="sc-group"><div class="sc-head"><span class="sc-num">04</span><div><div class="sc-en">LIVING</div><div class="sc-ko">생활가전존</div><div class="sc-desc">트롬 세탁·건조와 워시타워 컬러 월, 스타일러, 코드제로 청소기까지 생활가전 라인업 연출</div></div></div><div class="sc-grid"><div class="sc-tile sc-big" sc-camel-on-click="{{ openSc26 }}"><img src="assets/seocho-tromm-v1.webp" alt="트롬 세탁·건조존 전경" loading="lazy"><span class="sc-cap">트롬 세탁·건조존 전경</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc27 }}"><img src="assets/seocho-washtower-v1.webp" alt="워시타워 컬러 월" loading="lazy"><span class="sc-cap">워시타워 컬러 월</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc28 }}"><img src="assets/seocho-tromm-line-v1.webp" alt="트롬 오브제컬렉션 라인업" loading="lazy"><span class="sc-cap">트롬 오브제컬렉션 라인업</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc29 }}"><img src="assets/seocho-styler-v1.webp" alt="스타일러존" loading="lazy"><span class="sc-cap">스타일러존</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc15 }}"><img src="assets/seocho-vacuum-v1.webp" alt="코드제로 청소기존" loading="lazy"><span class="sc-cap">코드제로 청소기존</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc16 }}"><img src="assets/seocho-vacuum2-v1.webp" alt="청소기존과 라운지 동선" loading="lazy"><span class="sc-cap">청소기존 동선</span></div></div></div><div class="sc-group"><div class="sc-head"><span class="sc-num">05</span><div><div class="sc-en">STYLING</div><div class="sc-ko">연출존</div><div class="sc-desc">ART FOR YOU 라운지와 서가·웰컴 바 소품 스타일링, Grand OPEN·구독·웨딩 테마 연출</div></div></div><div class="sc-grid"><div class="sc-tile sc-big" sc-camel-on-click="{{ openSc30 }}"><img src="assets/seocho-artforyou-v1.webp" alt="ART FOR YOU 라운지" loading="lazy"><span class="sc-cap">ART FOR YOU 라운지</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc31 }}"><img src="assets/seocho-library-v1.webp" alt="라운지 서가·다이닝" loading="lazy"><span class="sc-cap">라운지 서가·다이닝</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc32 }}"><img src="assets/seocho-welcome-v1.webp" alt="웰컴 바" loading="lazy"><span class="sc-cap">웰컴 바</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc33 }}"><img src="assets/seocho-grandopen-v1.webp" alt="Grand OPEN 연출대" loading="lazy"><span class="sc-cap">Grand OPEN 연출대</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc17 }}"><img src="assets/seocho-subscribe-v1.webp" alt="구독 전문케어존" loading="lazy"><span class="sc-cap">구독 전문케어존</span></div><div class="sc-tile " sc-camel-on-click="{{ openSc18 }}"><img src="assets/seocho-wedding-v1.webp" alt="웨딩 페스타존" loading="lazy"><span class="sc-cap">웨딩 페스타존</span></div></div></div></div>
+  <section id="case-seocho" style="padding:100px 56px 140px;" aria-labelledby="seocho-title">
+    <div class="case-study-content">
+      <div class="case-study-kicker">LG전자 베스트샵 서초본점 · 매장 VMD</div>
+      <h2 id="seocho-title">서초본점 임원 방문 대비 존별 VMD 정비</h2>
+      <p class="case-study-summary">임원 방문을 앞두고 입구에서 제품 체험존과 라운지까지 방문 동선을 따라 전 층을 점검했습니다. 존별로 제품 진열, POP·사인, 소품 배치 상태를 확인하고 프리미엄 매장의 톤에 맞게 연출을 정비했습니다.</p>
 
+      <dl class="case-study-facts">
+        <div><dt>시기</dt><dd>2026년 10월</dd></div>
+        <div><dt>적용 범위</dt><dd>LG전자 베스트샵 서초본점 전 층</dd></div>
+        <div><dt>담당 범위</dt><dd>방문 동선 기준 사전 점검, 존별 보완 항목 정리, 제품·POP·소품 배치 및 현장 연출 정비</dd></div>
+      </dl>
+
+      <div>
+        <h3>방문 동선을 따라 점검 기준 정리</h3>
+        <ol class="case-study-process">
+          <li><strong>입구와 라운지</strong> · 웨딩 테마와 웰컴 공간에서 고객 시선이 닿는 위치의 소품·안내물 상태를 확인했습니다.</li>
+          <li><strong>제품 전시와 체험존</strong> · TV, LG SIGNATURE, 주방·생활가전에서 라인업과 체험 구역 사이의 연결을 살폈습니다.</li>
+          <li><strong>존별 보완</strong> · 제품 진열, POP 정렬, 소품 배치 중 손볼 항목을 정리해 현장에서 보완했습니다.</li>
+        </ol>
+      </div>
+
+      <div class="case-study-part">
+        <h3>존별 점검과 연출 정비</h3>
+        <sc-for list="{{ seochoAreas }}" as="area" hint-placeholder-count="6">
+          <article class="case-study-area">
+            <h4>{{ area.title }}</h4>
+            <dl class="seocho-actions">
+              <div><dt>점검</dt><dd>{{ area.check }}</dd></div>
+              <div><dt>연출 정비</dt><dd>{{ area.update }}</dd></div>
+            </dl>
+            <div class="case-study-pair">
+              <sc-for list="{{ area.primary }}" as="photo" hint-placeholder-count="2">
+                <figure>
+                  <button type="button" class="case-study-visual" aria-label="{{ photo.zoomLabel }}" sc-camel-on-click="{{ photo.onClick }}">
+                    <img src="{{ photo.src }}" alt="{{ photo.label }}" loading="lazy">
+                  </button>
+                  <figcaption>{{ photo.label }}</figcaption>
+                </figure>
+              </sc-for>
+            </div>
+            <sc-if value="{{ area.hasMore }}" hint-placeholder-val="{{ false }}">
+              <details class="case-study-more-photos">
+                <summary>{{ area.moreLabel }}</summary>
+                <div class="case-study-photo-grid">
+                  <sc-for list="{{ area.more }}" as="photo" hint-placeholder-count="3">
+                    <figure>
+                      <button type="button" class="case-study-visual" aria-label="{{ photo.zoomLabel }}" sc-camel-on-click="{{ photo.onClick }}">
+                        <img src="{{ photo.src }}" alt="{{ photo.label }}" loading="lazy">
+                      </button>
+                      <figcaption>{{ photo.label }}</figcaption>
+                    </figure>
+                  </sc-for>
+                </div>
+              </details>
+            </sc-if>
+          </article>
+        </sc-for>
+      </div>
+    </div>
   </section>
   </sc-if>
   <!-- Case study: Flagship D5 -->
@@ -1237,7 +1273,7 @@ a:hover { color:#eddcb0; }
       <div>
         <h3>시즌 연출 · 웨딩 페스타 쇼윈도</h3>
         <p class="case-study-summary">1층은 쇼윈도 정면과 입구에서 웨딩 페스타 테마가 어떻게 보이는지 확인하며 연출을 정비했습니다. 4층 상담 라운지의 플라워 설치는 같은 시즌 테마가 매장 안에서 어떻게 이어지는지 보여줍니다.</p>
-        <div class="d5-photo-grid">
+        <div class="case-study-photo-grid">
           <sc-for list="{{ d5Season }}" as="photo" hint-placeholder-count="3">
             <figure>
               <button type="button" class="case-study-visual" aria-label="{{ photo.zoomLabel }}" sc-camel-on-click="{{ photo.onClick }}">
@@ -1252,7 +1288,7 @@ a:hover { color:#eddcb0; }
       <div class="case-study-part">
         <h3>층별 진열·연출</h3>
         <sc-for list="{{ d5Floors }}" as="floor" hint-placeholder-count="4">
-          <article class="d5-floor-case">
+          <article class="case-study-area">
             <h4>{{ floor.title }}</h4>
             <p class="case-study-summary">{{ floor.desc }}</p>
             <div class="case-study-pair">
@@ -1265,9 +1301,9 @@ a:hover { color:#eddcb0; }
                 </figure>
               </sc-for>
             </div>
-            <details class="d5-more-photos">
+            <details class="case-study-more-photos">
               <summary>{{ floor.moreLabel }}</summary>
-              <div class="d5-photo-grid">
+              <div class="case-study-photo-grid">
                 <sc-for list="{{ floor.more }}" as="photo" hint-placeholder-count="3">
                   <figure>
                     <button type="button" class="case-study-visual" aria-label="{{ photo.zoomLabel }}" sc-camel-on-click="{{ photo.onClick }}">
@@ -1611,6 +1647,104 @@ class Component extends DCLogic {
       showSystem: ['vts','vboard','shorts'].includes(this.state.openCase),
       showDdm: this.state.openCase === 'ddm',
       showSeocho: this.state.openCase === 'seocho',
+      seochoAreas: [
+        {
+          title: "구독·웨딩존",
+          check: "구독 전문케어 POP의 정렬 상태와 입구에서 웨딩 구독 패키지가 보이는 위치를 확인했습니다.",
+          update: "구독 안내 POP를 정렬하고, 웨딩 구독 패키지 주변의 플라워와 소품을 정비해 입구에서 테마가 드러나도록 했습니다.",
+          primary: [
+            { src: "assets/seocho-subscribe-v1.webp", label: "구독 전문케어존" },
+            { src: "assets/seocho-wedding-v1.webp", label: "웨딩 페스타존" },
+          ],
+          more: []
+        },
+        {
+          title: "TV·올레드존",
+          check: "Micro RGB·올레드 AI 벽면, 스탠드존, 화질 체험존이 방문 동선에서 어떻게 이어지는지 살폈습니다.",
+          update: "TV 벽면의 라인업과 스탠드 진열을 정돈하고, 화질 체험존과 올레드 라운지로 이어지는 연출을 정비했습니다.",
+          primary: [
+            { src: "assets/seocho-tv-v1.webp", label: "TV존 전경" },
+            { src: "assets/seocho-picture-v1.webp", label: "화질 체험존" },
+          ],
+          more: [
+            { src: "assets/seocho-oledstand-v1.webp", label: "올레드 스탠드존" },
+            { src: "assets/seocho-tvwall-v1.webp", label: "TV존 코너" },
+            { src: "assets/seocho-lounge-v1.webp", label: "올레드 라운지" },
+            { src: "assets/seocho-standbyme-v1.webp", label: "스탠바이미 플랜트월" },
+          ]
+        },
+        {
+          title: "LG SIGNATURE존",
+          check: "TV존에서 이어지는 진입부, 블랙 스톤 월의 제품 라인업, 냉장고·와인셀러 내부 연출 상태를 확인했습니다.",
+          update: "스톤 월과 대형 식재가 있는 공간에 제품 라인업을 정돈했습니다. 냉장고와 와인셀러는 내부까지 볼 수 있도록 문을 열어 연출했습니다.",
+          primary: [
+            { src: "assets/seocho-sig-front-v1.webp", label: "SIGNATURE 라인업 정면" },
+            { src: "assets/seocho-sig-wine-v1.webp", label: "와인셀러 오픈 연출" },
+          ],
+          more: [
+            { src: "assets/seocho-evo-v1.webp", label: "올레드 evo·LG SIGNATURE 연결 동선" },
+            { src: "assets/seocho-sigentry-v1.webp", label: "LG SIGNATURE 진입부" },
+            { src: "assets/seocho-signature-v1.webp", label: "LG SIGNATURE 존" },
+            { src: "assets/seocho-sig-fridge-v1.webp", label: "냉장고 내부 연출" },
+          ]
+        },
+        {
+          title: "DIOS·주방존",
+          check: "냉장고·김치냉장고·정수기의 진열과 소형 조리 가전, 와인셀러, 키친 아일랜드의 배치를 살폈습니다.",
+          update: "DIOS 라인업과 냉장고 내부 전시를 정돈하고, 전자레인지·오븐과 아일랜드 주변은 주방에서의 쓰임이 드러나도록 연출을 정비했습니다.",
+          primary: [
+            { src: "assets/seocho-dios-hall-v1.webp", label: "DIOS 김치냉장고·정수기존" },
+            { src: "assets/seocho-island-v1.webp", label: "키친 아일랜드존" },
+          ],
+          more: [
+            { src: "assets/seocho-dios-detail-v1.webp", label: "DIOS 냉장고 내부 연출" },
+            { src: "assets/seocho-stem-v1.webp", label: "DIOS STEM 라인업" },
+            { src: "assets/seocho-microwave-v1.webp", label: "전자레인지·오븐존" },
+            { src: "assets/seocho-wine-v1.webp", label: "DIOS 와인셀러존" },
+          ]
+        },
+        {
+          title: "생활가전존",
+          check: "트롬 세탁·건조, 워시타워 컬러 월, 스타일러, 코드제로가 제품군별로 잘 보이는지와 청소기존에서 라운지로 이어지는 동선을 살폈습니다.",
+          update: "세탁·건조 라인업과 워시타워 컬러 월을 정돈하고, 스타일러와 코드제로 전시를 제품군별로 살펴볼 수 있게 진열을 정비했습니다.",
+          primary: [
+            { src: "assets/seocho-tromm-v1.webp", label: "트롬 세탁·건조존 전경" },
+            { src: "assets/seocho-washtower-v1.webp", label: "워시타워 컬러 월" },
+          ],
+          more: [
+            { src: "assets/seocho-tromm-line-v1.webp", label: "트롬 오브제컬렉션 라인업" },
+            { src: "assets/seocho-styler-v1.webp", label: "스타일러존" },
+            { src: "assets/seocho-vacuum-v1.webp", label: "코드제로 청소기존" },
+            { src: "assets/seocho-vacuum2-v1.webp", label: "청소기존과 라운지 동선" },
+          ]
+        },
+        {
+          title: "ART FOR YOU 라운지·웰컴 바",
+          check: "라운지 서가·다이닝과 웰컴 바의 소품 배치, Grand OPEN 연출대 상태를 확인했습니다.",
+          update: "라운지와 웰컴 바의 소품을 정돈하고, Grand OPEN 테마 연출대의 전시 상태를 정비했습니다.",
+          primary: [
+            { src: "assets/seocho-artforyou-v1.webp", label: "ART FOR YOU 라운지" },
+            { src: "assets/seocho-welcome-v1.webp", label: "웰컴 바" },
+          ],
+          more: [
+            { src: "assets/seocho-library-v1.webp", label: "라운지 서가·다이닝" },
+            { src: "assets/seocho-grandopen-v1.webp", label: "Grand OPEN 연출대" },
+          ]
+        },
+      ].map(area => {
+        const withZoom = photo => ({
+          ...photo,
+          zoomLabel: photo.label + ' 사진 확대',
+          onClick: () => this.openLightbox(photo.src)
+        });
+        return {
+          ...area,
+          primary: area.primary.map(withZoom),
+          more: area.more.map(withZoom),
+          hasMore: area.more.length > 0,
+          moreLabel: '현장 사진 ' + area.more.length + '장 더 보기'
+        };
+      }),
       showD5: this.state.openCase === 'd5',
       showInt: this.state.openCase === 'int',
       d5Season: [
@@ -1710,39 +1844,6 @@ class Component extends DCLogic {
           moreLabel: '현장 사진 ' + floor.more.length + '장 더 보기'
         };
       }),
-      openSc30: () => this.openLightbox('assets/seocho-artforyou-v1.webp'),
-      openSc31: () => this.openLightbox('assets/seocho-library-v1.webp'),
-      openSc32: () => this.openLightbox('assets/seocho-welcome-v1.webp'),
-      openSc33: () => this.openLightbox('assets/seocho-grandopen-v1.webp'),
-      openSc26: () => this.openLightbox('assets/seocho-tromm-v1.webp'),
-      openSc27: () => this.openLightbox('assets/seocho-washtower-v1.webp'),
-      openSc28: () => this.openLightbox('assets/seocho-tromm-line-v1.webp'),
-      openSc29: () => this.openLightbox('assets/seocho-styler-v1.webp'),
-      openSc23: () => this.openLightbox('assets/seocho-microwave-v1.webp'),
-      openSc24: () => this.openLightbox('assets/seocho-dios-hall-v1.webp'),
-      openSc25: () => this.openLightbox('assets/seocho-island-v1.webp'),
-      openSc22: () => this.openLightbox('assets/seocho-standbyme-v1.webp'),
-      openSc19: () => this.openLightbox('assets/seocho-sig-front-v1.webp'),
-      openSc20: () => this.openLightbox('assets/seocho-sig-fridge-v1.webp'),
-      openSc21: () => this.openLightbox('assets/seocho-sig-wine-v1.webp'),
-      openSc1: () => this.openLightbox('assets/seocho-tv-v1.webp'),
-      openSc2: () => this.openLightbox('assets/seocho-tvwall-v1.webp'),
-      openSc3: () => this.openLightbox('assets/seocho-evo-v1.webp'),
-      openSc4: () => this.openLightbox('assets/seocho-sigentry-v1.webp'),
-      openSc5: () => this.openLightbox('assets/seocho-signature-v1.webp'),
-      openSc6: () => this.openLightbox('assets/seocho-oledstand-v1.webp'),
-      openSc7: () => this.openLightbox('assets/seocho-lounge-v1.webp'),
-      openSc8: () => this.openLightbox('assets/seocho-picture-v1.webp'),
-      openSc9: () => this.openLightbox('assets/seocho-dios-v1.webp'),
-      openSc10: () => this.openLightbox('assets/seocho-stem-v1.webp'),
-      openSc11: () => this.openLightbox('assets/seocho-fitmax-v1.webp'),
-      openSc12: () => this.openLightbox('assets/seocho-dios-detail-v1.webp'),
-      openSc13: () => this.openLightbox('assets/seocho-wine-v1.webp'),
-      openSc14: () => this.openLightbox('assets/seocho-kitchen-v1.webp'),
-      openSc15: () => this.openLightbox('assets/seocho-vacuum-v1.webp'),
-      openSc16: () => this.openLightbox('assets/seocho-vacuum2-v1.webp'),
-      openSc17: () => this.openLightbox('assets/seocho-subscribe-v1.webp'),
-      openSc18: () => this.openLightbox('assets/seocho-wedding-v1.webp'),
       openDdm016: () => this.openLightbox('assets/ddm-016.jpg'),
       openDdm028: () => this.openLightbox('assets/ddm-028.jpg'),
       openDdm013: () => this.openLightbox('assets/ddm-013.jpg'),
@@ -1813,7 +1914,7 @@ class Component extends DCLogic {
         { tag: 'Styling', client: 'LG전자 베스트샵 동대문점', title: '구독존·생활씬 소품 연출', year: '2026', desc: '카페를 오가는 고객이 가전 구독을 접하도록 주방·거실·드레스룸의 생활씬을 구성하고, 소품 제안부터 현장 연출까지 진행.', placeholder: '현장 연출 완료', chips: ['구독존','생활씬','소품 기획'], image: 'assets/ddm-016.jpg', onClick: () => this.openCase('ddm') },
         { tag: 'Event', client: '롯데하이마트', title: '하이마트 56개점 행사존 VMD', year: '2026', desc: 'LG전자 SALE 연출물 7종의 시안을 작업하고, 대형·중형·소형점 조성안을 56개점에 배포해 현장 연출과 점검을 진행.', placeholder: '현장 연출 완료', chips: ['규모별 조성안','제작 시안','56개점'], image: 'assets/himart-thumb.jpg', onClick: () => this.openCase('himart') },
         { tag: 'Flagship', client: 'LG전자 플래그십 D5(강남)', title: '플래그십 D5 층별 VMD와 시즌 쇼윈도', year: '정기 운영', desc: '웰컴 라운지부터 프리미엄 쇼룸까지 층별 연출을 점검·정비하고, 웨딩 페스타 시즌 쇼윈도와 입구 연출을 운영.', placeholder: '현장 사진', chips: ['층별 VMD','웨딩 페스타','시즌 쇼윈도'], image: 'assets/d5-4f-magnitlounge-v1.webp', onClick: () => this.openCase('d5') },
-        { tag: 'Premium', client: 'LG전자 베스트샵 서초본점', title: '임원 방문 대비 매장 프리미엄화', year: '2026', desc: '임원 방문에 맞춰 TV·SIGNATURE·구독·웨딩 존 등 전 매장을 점검하고, 프리미엄 브랜드 경험이 이어지도록 연출을 정비.', placeholder: 'STORE PHOTO', chips: ['매장 점검','존별 연출','임원 방문'], image: 'assets/seocho-tv-v1.webp', onClick: () => this.openCase('seocho') },
+        { tag: 'Premium', client: 'LG전자 베스트샵 서초본점', title: '서초본점 임원 방문 대비 존별 VMD 정비', year: '2026', desc: '방문 동선을 따라 전 층을 점검하고, 구독·웨딩부터 TV·SIGNATURE·생활가전까지 존별 진열·POP·소품 연출을 정비.', placeholder: '현장 사진', chips: ['방문 동선','존별 점검','현장 연출'], image: 'assets/seocho-tv-v1.webp', onClick: () => this.openCase('seocho') },
         { tag: 'Interior', client: '초읍 크리스탈 산부인과·피부과 외', title: '실내건축 설계·시공', year: '2009', desc: '병원 등 상업 공간의 콘셉트 기획부터 조닝·도면 설계, 마감재 선정과 현장 시공까지 직접 진행한 인테리어 프로젝트.', placeholder: 'INTERIOR', chips: ['설계','시공','조닝'], image: 'assets/int-thumb-v1.webp', onClick: () => this.openCase('int') },
       ]),
       openLoungeFront: () => this.openLightbox('assets/jf-a.jpg'),
