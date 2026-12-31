@@ -271,6 +271,44 @@ h1[style*="clamp(52px"] { font-size: clamp(40px, 5vw, 72px) !important; line-hei
 .himart-tier-details .case-study-process li + li { margin-top:5px; }
 @media (max-width: 880px) { .himart-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width: 620px) { .himart-grid { grid-template-columns:minmax(0,1fr); } }
+#career { scroll-margin-top:76px; }
+#career-title { font:800 clamp(34px,4vw,52px)/1.2 'Manrope',sans-serif; margin:0 0 36px; }
+.career-entry {
+  display:grid; grid-template-columns:minmax(0,190px) minmax(0,1fr);
+  gap:20px clamp(24px,4vw,56px); padding:32px 0;
+  border-top:1px solid rgba(255,255,255,.12);
+}
+.career-period { font-size:13px; font-weight:700; color:#d9c18a; margin-bottom:6px; }
+.career-position h3 { font-size:18px; line-height:1.45; margin:0; }
+.career-teams, .career-metrics, .career-groups { display:grid; gap:12px 20px; }
+.career-teams, .career-groups { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.career-teams { margin:0 0 12px; }
+.career-teams dt { font-weight:700; margin:0 0 3px; }
+.career-teams dd, .career-summary { color:#c9c3b6; font-size:14px; line-height:1.6; margin:0; }
+.career-summary { margin-bottom:20px; }
+.career-metrics {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  margin:0 0 26px; padding:15px 0;
+  border-block:1px solid rgba(255,255,255,.12);
+}
+.career-metrics div { display:flex; flex-direction:column-reverse; justify-content:flex-end; gap:4px; }
+.career-metrics dt { color:#c9c3b6; font-size:12px; line-height:1.45; }
+.career-metrics dd { margin:0; font:800 clamp(22px,3vw,32px)/1.15 'Manrope',sans-serif; color:#d9c18a; }
+.career-group { background:#141617; border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:16px 18px; }
+.career-group h4 { color:#f2efe9; margin:0 0 10px; font-size:15px; }
+.career-group ul { display:grid; gap:7px; margin:0; padding-left:1.15em; color:#c9c3b6; font-size:14px; line-height:1.6; }
+.career-group li::marker { color:#d9c18a; }
+.career-entry :is(p,li,dt,dd,h3,h4) { word-break:keep-all; overflow-wrap:anywhere; text-wrap:pretty; }
+@media (max-width:900px) {
+  .career-entry { grid-template-columns:minmax(0,1fr); gap:16px; }
+}
+@media (max-width:620px) {
+  #career-title { margin-bottom:24px; }
+  .career-entry { padding:24px 0; }
+  .career-teams, .career-groups { grid-template-columns:minmax(0,1fr); }
+  .career-metrics { gap:8px; }
+  .career-metrics dt { font-size:11px; }
+}
 #work { scroll-margin-top: 76px; }
 @media (max-width: 1024px) {
   .portfolio-hero { padding: 120px 28px 42px; }
@@ -870,30 +908,53 @@ a:hover { color:#eddcb0; }
   </section>
 
   <!-- Career timeline -->
-  <section id="career" style="padding:140px 56px; background:#101213; border-top:1px solid rgba(255,255,255,0.06); border-bottom:1px solid rgba(255,255,255,0.06);">
-    <div style="font-size:13px; font-weight:600; letter-spacing:0.18em; color:#d9c18a; margin-bottom:16px; text-transform:uppercase;">Career</div>
-    <h2 style="font-family:'Manrope'; font-weight:800; font-size:clamp(34px,4vw,52px); margin:0 0 64px; letter-spacing:-0.01em; max-width:700px;">VMD 경력 타임라인</h2>
+  <section id="career" style="padding:140px 56px; background:#101213;" aria-labelledby="career-title">
+    <div class="case-study-kicker">CAREER</div>
+    <h2 id="career-title">VMD 경력 타임라인</h2>
 
-    <div style="display:flex; flex-direction:column; gap:0;">
-      <sc-for list="{{ careerItems }}" as="c" hint-placeholder-count="5">
-        <div style="display:grid; grid-template-columns: 220px 1fr; gap:40px; padding:40px 0; border-top:1px solid rgba(255,255,255,0.08);">
-          <div>
-            <div style="font-family:'Manrope'; font-weight:800; font-size:20px; color:#f2efe9; margin-bottom:8px;">{{ c.period }}</div>
-            <div style="font-size:14px; font-weight:600; color:#d9c18a;">{{ c.role }}</div>
-          </div>
-          <div>
-            <p style="color:#c9c3b6; font-size:15px; line-height:1.6; margin:0 0 16px;">{{ c.summary }}</p>
-            <ul style="margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:10px;">
-              <sc-for list="{{ c.bullets }}" as="b" hint-placeholder-count="3">
-                <li style="font-size:14px; color:#a9a294; line-height:1.6; padding-left:20px; position:relative;">
-                  <span style="position:absolute; left:0; top:8px; width:6px; height:6px; border-radius:50%; background:#d9c18a;"></span>{{ b }}
-                </li>
+    <sc-for list="{{ careerItems }}" as="c" hint-placeholder-count="3">
+      <article class="career-entry">
+        <div class="career-position">
+          <div class="career-period">{{ c.period }}</div>
+          <h3>{{ c.role }}</h3>
+        </div>
+        <div class="career-record">
+          <sc-if value="{{ c.hasTeams }}" hint-placeholder-val="{{ false }}">
+            <dl class="career-teams">
+              <sc-for list="{{ c.teams }}" as="team" hint-placeholder-count="2">
+                <div>
+                  <dt>{{ team.name }}</dt>
+                  <dd>{{ team.period }} · {{ team.scope }}</dd>
+                </div>
               </sc-for>
-            </ul>
+            </dl>
+          </sc-if>
+          <p class="career-summary">{{ c.summary }}</p>
+          <sc-if value="{{ c.hasStats }}" hint-placeholder-val="{{ false }}">
+            <dl class="career-metrics">
+              <sc-for list="{{ c.stats }}" as="metric" hint-placeholder-count="3">
+                <div>
+                  <dt>{{ metric.label }}</dt>
+                  <dd>{{ metric.value }}</dd>
+                </div>
+              </sc-for>
+            </dl>
+          </sc-if>
+          <div class="career-groups">
+            <sc-for list="{{ c.groups }}" as="group" hint-placeholder-count="4">
+              <div class="career-group">
+                <h4>{{ group.title }}</h4>
+                <ul>
+                  <sc-for list="{{ group.items }}" as="item" hint-placeholder-count="2">
+                    <li>{{ item }}</li>
+                  </sc-for>
+                </ul>
+              </div>
+            </sc-for>
           </div>
         </div>
-      </sc-for>
-    </div>
+      </article>
+    </sc-for>
   </section>
 
   <!-- Interior career -->
@@ -1800,40 +1861,81 @@ class Component extends DCLogic {
       ]),
       careerItems: [
         {
-          period: '2023.01–현재', role: 'VMD Plus · 책임 (파트장)',
-          summary: 'VMD팀 수도권파트 (2026.01~, 13명) — 파트 통합 후 수도권 VMD 총괄 / 중부파트 (2023.01~2025.12, 7~9명) — 중부권 VMD 총괄. 주요 클라이언트: LG전자 한국영업본부, HSAD.',
-          bullets: [
-            '다점포 운영 총괄 — 서울·경기·강원 483개 매장 VMD 총괄(파트 통합으로 283개→483개, 약 1.7배 증가에도 점검 품질 유지), 2026년 1~10월 64개 매장 오픈 연출, 신제품 출시 POP·연출존 조성(DIOS·트롬 워시타워·OLED TV·스탠바이미 등)',
-            '특화 매장 기획·관리 — HiP 동대문점 구독·생활씬존, 제주 플래그십 리뉴얼 콘셉트 기획부터 소품 선정·견적·광고주 승인·현장 연출까지 전 과정 수행, LG전자 플래그십 D5(강남, 지상 5층) 층별 진열·연출 정기 점검 및 정비',
-            '행사·임원 방문 대응 — 롯데하이마트 LG전자 SALE 행사 연출 아이템 7종 기획, 매장 규모 3등급별 조성안 표준화로 56개점 배포·점검 / 임원 방문 매장 20건(본부장·CEO 8건 등) 사전 점검·현장 리터칭, 서초본점 전 매장 존별 정비',
-            '품질 관리·광고주 커뮤니케이션 — 리얼보이스 최종 검수·V-Works 승인, 점검 보고·활동 가이드 제안으로 광고주 만족도 우수 평가 → 핵심 점검 메인 운영팀 구성 / LG전자–HSAD–VMD플러스 3자 연출·제작·정산 조율',
-            '업무 디지털화 — 흩어진 엑셀·메신저 자료 취합 문제를 AI 코딩 도구로 직접 개발한 VTS·V-Board로 해결해 13명 평가 취합을 10분 안에 완료, 전사 최초 원드라이브 기반 취합 방식 도입 → 타 파트 확대 적용',
-            '조직 운영 체계 — 직급별 월 목표·360도 정량평가 체계 설계·운영, 신규 입사자 교육자료·노션 정보 공유 체계·점검 보고서 가이드 구축'
+          period: '2023.01–현재',
+          role: 'VMD Plus · 책임 (파트장)',
+          teams: [
+            { name: '수도권파트', period: '2026.01–현재', scope: '13명 · 서울·경기·강원 483개 매장 VMD 총괄' },
+            { name: '중부파트', period: '2023.01–2025.12', scope: '7~9명 · 중부권 VMD 총괄' }
+          ],
+          summary: '주요 클라이언트 · LG전자 한국영업본부, HSAD',
+          stats: [
+            { value: '64개', label: '매장 오픈 연출 · 2026년 1~10월' },
+            { value: '56개점', label: '하이마트 행사존 조성안 배포' },
+            { value: '20건', label: '임원 방문 매장 대응' }
+          ],
+          groups: [
+            { title: '공간 기획·현장 연출', items: [
+              '제주 Family Lounge의 공간 콘셉트, Illustrator 계획안, AI 시뮬레이션, 소품 구성·견적 제출 및 현장 연출',
+              '동대문점 구독존·생활씬 소품 기획·연출, 플래그십 D5 층별 진열·연출 정기 점검'
+            ] },
+            { title: '매장 그래픽·프로모션', items: [
+              '하이마트 LG전자 SALE 연출물 7종 기획, 매장 규모별 조성안 3종 표준화 및 배포·점검',
+              'DIOS·트롬 워시타워·OLED TV·스탠바이미 등 신제품 출시 POP 및 연출존 조성'
+            ] },
+            { title: '다점포 운영·현장 점검', items: [
+              '파트 통합으로 담당 매장이 283개에서 483개로 늘어난 뒤에도 점검 품질 유지',
+              '본부장·CEO 방문 8건을 포함한 임원 방문 사전 점검과 현장 보완, 서초본점 전 매장 존별 정비'
+            ] },
+            { title: '품질 관리·협업', items: [
+              '리얼보이스 최종 검수와 V-Works 승인, 점검 보고·활동 가이드 제안',
+              '광고주 만족도 우수 평가 및 핵심 점검 운영팀 구성, LG전자·HSAD·VMD Plus 간 연출·제작·정산 조율'
+            ] },
+            { title: '업무 디지털화', items: [
+              'VTS·V-Board를 개발해 13명 평가 취합을 10분 안에 완료',
+              '전사 최초 OneDrive 기반 취합 방식을 도입하고 타 파트로 확대 적용'
+            ] },
+            { title: '팀 운영·교육', items: [
+              '직급별 월 목표와 360도 정량평가 체계 설계·운영',
+              '신규 입사자 교육자료, Notion 정보 공유 체계, 점검 보고서 가이드 구축'
+            ] }
           ]
         },
         {
-          period: '2014.03–2022.12', role: 'VMD Plus (고용승계) · 대리 → 선임',
-          summary: 'LG전자 베스트샵·혼매 VMD 실행. 담당 지역 안산·안양·시화 → 평택·수원·용인·성남·화성.',
-          bullets: [
-            '이마트 동탄점 외 18지점, 롯데백화점 동탄점 외 15지점, 하이마트 선부점 외 22지점 오픈 연출',
-            '스타일러 드레스룸·오브제컬렉션·라이프스타일·팀홈 존 소품 기획·연출',
-            '갤러리아 광교점 시그니처 키친스위트 매장 소품 기획·연출',
-            '냉장고·에어컨·김치냉장고 시즌 특화존 및 혼수·이사 행사존 POP 기획·연출, 에어컨 필터 POP 양산',
-            'KES 한국전자전 LG DIOS 소품 연출(2018), LG전자 부스 소품 기획·연출(2019)',
-            '사내 일본 연수(2017)'
+          period: '2014.03–2022.12',
+          role: 'VMD Plus (고용승계) · 대리 → 선임',
+          summary: 'LG전자 베스트샵·혼매 VMD 실행 · 담당 지역은 안산·안양·시화, 이후 평택·수원·용인·성남·화성',
+          groups: [
+            { title: '공간 연출·매장 그래픽', items: [
+              '스타일러 드레스룸·오브제컬렉션·라이프스타일·팀홈 존과 갤러리아 광교점 시그니처 키친스위트 소품 기획·연출',
+              '냉장고·에어컨·김치냉장고 시즌 특화존과 혼수·이사 행사존 POP 기획·연출, 에어컨 필터 POP 양산'
+            ] },
+            { title: '매장 오픈·전시', items: [
+              '이마트 동탄점 외 18지점, 롯데백화점 동탄점 외 15지점, 하이마트 선부점 외 22지점 오픈 연출',
+              'KES 한국전자전 LG DIOS 소품 연출(2018), LG전자 부스 소품 기획·연출(2019)',
+              '사내 일본 연수(2017)'
+            ] }
           ]
         },
         {
-          period: '2011.04–2014.02', role: '비주얼지 · 사원 → 대리',
-          summary: 'LG전자 베스트샵·혼매 VMD 실행. 담당 지역 인천·부천.',
-          bullets: [
-            '홈플러스 부천상동점 외 25지점 오픈 연출',
-            '냉장고·에어컨·김치냉장고 시즌 특화존 및 혼수·이사 행사존 POP 기획·연출',
-            '이마트 창립 55주년 기념 행사장 POP 기획·연출',
-            '사내 우수사원 선정(2014)'
+          period: '2011.04–2014.02',
+          role: '비주얼지 · 사원 → 대리',
+          summary: 'LG전자 베스트샵·혼매 VMD 실행 · 인천·부천 담당',
+          groups: [
+            { title: '매장 오픈·현장 연출', items: [
+              '홈플러스 부천상동점 외 25지점 오픈 연출',
+              '냉장고·에어컨·김치냉장고 시즌 특화존 및 혼수·이사 행사존 연출'
+            ] },
+            { title: '매장 그래픽·성과', items: [
+              '시즌·혼수·이사 행사존과 이마트 창립 55주년 기념 행사장 POP 기획·연출',
+              '사내 우수사원 선정(2014)'
+            ] }
           ]
         }
-      ],
+      ].map(entry => ({
+        ...entry,
+        hasTeams: Boolean(entry.teams),
+        hasStats: Boolean(entry.stats)
+      })),
       aboutStats: [
         { value: '483개', label: '수도권 담당 매장' },
         { value: '13명', label: '조직 인원' },
