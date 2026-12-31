@@ -173,37 +173,25 @@ h1[style*="clamp(52px"] { font-size: clamp(40px, 5vw, 72px) !important; line-hei
 }
 
 .portfolio-hero {
-  max-width: 1600px; margin-inline: auto; padding: 144px 56px 72px;
-  display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
-  gap: clamp(32px, 5vw, 80px); align-items: center;
+  max-width:1600px; margin-inline:auto; padding:144px 56px 50px;
 }
 .portfolio-hero h1 {
-  font: 800 clamp(38px, 4.4vw, 72px)/1.12 'Manrope', sans-serif;
-  letter-spacing: -.045em; margin: 0 0 24px;
+  font:800 clamp(38px, 4.4vw, 72px)/1.12 'Manrope', sans-serif;
+  letter-spacing:-.045em; margin:0 0 24px; max-inline-size:17em;
+  word-break:keep-all; text-wrap:balance;
 }
-.portfolio-hero .hero-intro { color: #c9c3b6; font-size: 17px; line-height: 1.8; max-width: 36ch; margin: 0 0 28px; }
-.hero-stats { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 24px 0 0; padding: 0; list-style: none; font-size: 13px; color: #a9a294; }
-.hero-stats strong { color: #f2efe9; margin-right: 4px; }
-.hero-project {
-  position: relative; display: block; width: 100%; overflow: hidden; border-radius: 20px;
-  border: 1px solid rgba(255,255,255,.12); padding: 0; background: #141617;
-  cursor: pointer; color: #f2efe9; text-align: left; font: inherit;
+.portfolio-hero .hero-intro {
+  color:#c9c3b6; font-size:17px; line-height:1.8;
+  max-inline-size:48em; margin:0 0 28px; text-wrap:balance;
 }
-.hero-project img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.hero-project-caption {
-  display: flex; justify-content: space-between; align-items: end; gap: 12px;
-  position: absolute; inset: auto 0 0; padding: 52px 24px 21px;
-  background: linear-gradient(transparent, rgba(13,15,16,.92));
-}
-.hero-project-caption strong { display: block; font-size: clamp(18px, 2.2vw, 28px); }
-.hero-project-caption small { display: block; color: #e0d6c6; margin-top: 5px; font-size: 13px; }
-.hero-project-arrow { color: #d9c18a; font-size: 23px; }
+.hero-stats { display:flex; flex-wrap:wrap; gap:12px 24px; margin:24px 0 0; padding:0; list-style:none; font-size:13px; color:#a9a294; }
+.hero-stats strong { color:#f2efe9; margin-right:4px; }
 .project-detail-link {
   border: 0; background: none; padding: 0; color: #d9c18a; font: inherit; font-weight: 700;
   cursor: pointer; text-decoration: underline; text-underline-offset: 5px;
 }
 .project-detail-link { display: inline-block; margin-top: 20px; font-size: 14px; }
-.hero-project:focus-visible, .project-detail-link:focus-visible,
+.project-detail-link:focus-visible,
 .case-study-visual:focus-visible, .project-close:focus-visible { outline: 2px solid #d9c18a; outline-offset: 3px; }
 .case-study-content { max-width: 1180px; margin-inline: auto; }
 .case-study-content h2 { font: 800 clamp(34px, 5vw, 66px)/1.08 'Manrope', sans-serif; letter-spacing: -.04em; margin: 0 0 18px; }
@@ -285,13 +273,12 @@ h1[style*="clamp(52px"] { font-size: clamp(40px, 5vw, 72px) !important; line-hei
 @media (max-width: 620px) { .himart-grid { grid-template-columns:minmax(0,1fr); } }
 #work { scroll-margin-top: 76px; }
 @media (max-width: 1024px) {
-  .portfolio-hero { padding: 120px 28px 64px; }
+  .portfolio-hero { padding: 120px 28px 42px; }
 }
 @media (max-width: 760px) {
-  .portfolio-hero { padding: 100px 20px 44px; grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .portfolio-hero { padding: 100px 20px 32px; }
   .portfolio-hero h1 { font-size: clamp(32px, 8vw, 48px); }
   .portfolio-hero .hero-intro { font-size: 15px; margin-bottom: 19px; }
-  .hero-project-caption { padding: 42px 16px 16px; }
   .case-study-facts { grid-template-columns: 1fr 1fr; }
   .case-study-facts > :last-child { grid-column: 1 / -1; }
 }
@@ -836,7 +823,7 @@ a:hover { color:#eddcb0; }
   <section class="portfolio-hero" aria-labelledby="portfolio-title">
     <div>
       <div class="case-study-kicker">리테일 VMD · 오송이</div>
-      <h1 id="portfolio-title">브랜드를 매장에서<br>경험할 수 있도록<br>디자인합니다.</h1>
+      <h1 id="portfolio-title">브랜드를 매장에서 경험할 수 있도록 디자인합니다.</h1>
       <p class="hero-intro">LG전자 플래그십과 리테일 매장에서 공간 콘셉트, 생활씬 연출, 프로모션 그래픽을 기획하고 현장 구현까지 맡아왔습니다.</p>
       <ul class="hero-stats">
         <li><strong>15년</strong> VMD 경력</li>
@@ -844,13 +831,6 @@ a:hover { color:#eddcb0; }
         <li><strong>13명</strong> 파트 리딩</li>
       </ul>
     </div>
-    <button class="hero-project" type="button" aria-label="JEJU Family Lounge 상세 사례 보기" sc-camel-on-click="{{ openFeaturedJeju }}">
-      <img src="assets/1c956282.webp" alt="시공을 마친 제주본점 포토존과 패밀리 라운지" fetchpriority="high">
-      <span class="hero-project-caption">
-        <span><strong>JEJU Family Lounge</strong><small>LG전자 베스트샵 제주본점 · 시공 완료</small></span>
-        <span class="hero-project-arrow" aria-hidden="true">↗</span>
-      </span>
-    </button>
   </section>
 
   <!-- Work grid -->
@@ -1627,7 +1607,6 @@ class Component extends DCLogic {
         const imgs = { vts: ['vts-1','vts-2','vts-3','vts-4','vts-5','vts-6'], vboard: ['vb-1','vb-2','vb-3','vb-4'], shorts: ['hs-1','hs-2','hs-3','hs-4'] };
         return L.map(s => ({ ...s, hasFlow: s.flow.length > 0, onOpen: () => this.openCase(s.key),
           features: s.features.map((f, i) => ({ ...f, img: 'assets/' + imgs[s.key][i] + '.png', onClick: () => this.openLightbox('assets/' + imgs[s.key][i] + '.png') })) })); })(),
-      openFeaturedJeju: () => this.openCase('jeju'),
       showJeju: this.state.openCase === 'jeju',
       showSystem: ['vts','vboard','shorts'].includes(this.state.openCase),
       showDdm: this.state.openCase === 'ddm',
