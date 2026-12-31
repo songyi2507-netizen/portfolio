@@ -57,14 +57,13 @@
 <style id="responsive-overrides">
 /* ===== 반응형 보정 (인라인 스타일 덮어쓰기) ===== */
 img { max-width: 100%; }
-#case-d5 > *, #case-int > * { max-width:1100px !important; margin-left:auto !important; margin-right:auto !important; }
+#case-int > * { max-width:1100px !important; margin-left:auto !important; margin-right:auto !important; }
 #case-int .sc-head { display:flex; gap:20px; align-items:flex-start; margin-bottom:22px; padding-top:22px; border-top:1px solid rgba(255,255,255,0.08); }
 #case-int .sc-num { font-family:'Manrope'; font-weight:800; font-size:28px; color:#d9c18a; line-height:1; }
 #case-int .sc-en { font-size:12px; font-weight:600; letter-spacing:0.16em; color:#8a8378; margin-bottom:6px; }
 #case-int .sc-ko { font-family:'Manrope'; font-weight:700; font-size:19px; color:#f2efe9; margin-bottom:6px; }
 #case-int .sc-desc { font-size:14px; color:#a9a294; line-height:1.6; }
 #case-int .sc-head { max-width:1100px; margin-left:auto; margin-right:auto; }
-#case-d5 .d5-floor > .sc-head { max-width:1100px; margin-left:auto; margin-right:auto; }
 #case-int .d5-floor { margin-bottom:88px; }
 #case-int .d5-main, #case-int .d5-strip-wrap { max-width:1100px; margin-left:auto; margin-right:auto; }
 #case-int .d5-main { position:relative; aspect-ratio:1630/915; border-radius:12px; overflow:hidden; background:#fff; touch-action:pan-y; }
@@ -83,55 +82,6 @@ img { max-width: 100%; }
 #case-int .d5-snav { flex:0 0 auto; width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,0.18); background:transparent; color:#c9c3b6; font-size:22px; line-height:1; cursor:pointer; padding:0 0 3px; }
 #case-int .d5-snav:hover { border-color:#d9c18a; color:#d9c18a; }
 @media (max-width: 760px) { #case-int .d5-nav { width:34px; height:34px; font-size:20px; } #case-int .d5-thumb { width:110px; } #case-int .d5-snav { display:none; } }
-#case-d5 .d5-floor { margin-bottom:88px; }
-#case-d5 .d5-main, #case-d5 .d5-strip-wrap { max-width:1100px; margin-left:auto; margin-right:auto; }
-#case-d5 .d5-main { position:relative; aspect-ratio:4/3; border-radius:16px; overflow:hidden; background:#141617; touch-action:pan-y; }
-#case-d5 .d5-main-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; transition:opacity .25s; }
-#case-d5 .d5-main::after { content:''; position:absolute; inset:auto 0 0 0; height:30%; background:linear-gradient(transparent, rgba(8,9,10,0.7)); pointer-events:none; }
-#case-d5 .d5-cap { position:absolute; left:20px; bottom:16px; z-index:1; font-size:15px; font-weight:600; color:#f2efe9; }
-#case-d5 .d5-count { position:absolute; right:20px; bottom:16px; z-index:1; font-family:'Manrope'; font-size:13px; font-weight:700; color:#d9c18a; letter-spacing:0.06em; }
-#case-d5 .d5-nav { position:absolute; top:50%; transform:translateY(-50%); z-index:2; width:48px; height:48px; border-radius:50%; border:1px solid rgba(255,255,255,0.25); background:rgba(13,15,16,0.55); backdrop-filter:blur(6px); color:#f2efe9; font-size:28px; line-height:1; cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0 0 4px; transition:background .2s; }
-#case-d5 .d5-nav:hover { background:rgba(217,193,138,0.85); color:#0d0f10; }
-#case-d5 .d5-prev { left:16px; } #case-d5 .d5-next { right:16px; }
-#case-d5 .d5-strip-wrap { position:relative; display:flex; align-items:center; gap:10px; margin-top:12px; }
-#case-d5 .d5-strip { flex:1; display:flex; gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
-#case-d5 .d5-strip::-webkit-scrollbar { display:none; }
-#case-d5 .d5-thumb { flex:0 0 auto; width:168px; aspect-ratio:4/3; border-radius:10px; overflow:hidden; padding:0; border:2px solid transparent; background:#141617; cursor:pointer; scroll-snap-align:start; opacity:.55; transition:opacity .2s, border-color .2s; }
-#case-d5 .d5-thumb img { width:100%; height:100%; object-fit:cover; display:block; }
-#case-d5 .d5-thumb:hover { opacity:.85; }
-#case-d5 .d5-thumb[data-active="1"] { opacity:1; border-color:#d9c18a; }
-#case-d5 .d5-snav { flex:0 0 auto; width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,0.18); background:transparent; color:#c9c3b6; font-size:22px; line-height:1; cursor:pointer; padding:0 0 3px; }
-#case-d5 .d5-snav:hover { border-color:#d9c18a; color:#d9c18a; }
-@media (max-width: 760px) {
-  #case-d5 .d5-main { border-radius:12px; }
-  #case-d5 .d5-nav { width:38px; height:38px; font-size:22px; }
-  #case-d5 .d5-prev { left:8px; } #case-d5 .d5-next { right:8px; }
-  #case-d5 .d5-cap { left:12px; bottom:10px; font-size:13px; } #case-d5 .d5-count { right:12px; bottom:10px; font-size:12px; }
-  #case-d5 .d5-thumb { width:104px; } #case-d5 .d5-snav { display:none; }
-  #case-d5 .d5-floor { margin-bottom:60px; }
-}
-#case-d5 .sc-group { margin-bottom: 72px; }
-#case-d5 .sc-head { display:flex; gap:20px; align-items:flex-start; margin-bottom:22px; padding-top:22px; border-top:1px solid rgba(255,255,255,0.08); }
-#case-d5 .sc-num { font-family:'Manrope'; font-weight:800; font-size:28px; color:#d9c18a; line-height:1; }
-#case-d5 .sc-en { font-size:12px; font-weight:600; letter-spacing:0.16em; color:#8a8378; margin-bottom:6px; }
-#case-d5 .sc-ko { font-family:'Manrope'; font-weight:700; font-size:19px; color:#f2efe9; margin-bottom:6px; }
-#case-d5 .sc-desc { font-size:14px; color:#a9a294; line-height:1.6; }
-#case-d5 .sc-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
-#case-d5 .sc-grid.sc-two { grid-template-columns:repeat(2,minmax(0,1fr)); }
-#case-d5 .sc-tile { position:relative; aspect-ratio:4/3; border-radius:14px; overflow:hidden; cursor:zoom-in; background:#141617; }
-#case-d5 .sc-tile.sc-big { grid-column:span 2; grid-row:span 2; aspect-ratio:auto; }
-#case-d5 .sc-tile img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s cubic-bezier(.16,1,.3,1); }
-#case-d5 .sc-tile:hover img { transform:scale(1.04); }
-#case-d5 .sc-tile::after { content:''; position:absolute; inset:auto 0 0 0; height:45%; background:linear-gradient(transparent, rgba(8,9,10,0.75)); pointer-events:none; }
-#case-d5 .sc-cap { position:absolute; left:14px; bottom:12px; z-index:1; font-size:13px; font-weight:600; color:#f2efe9; letter-spacing:0.01em; }
-@media (min-width: 761px) { #case-d5 .sc-grid:not(.sc-two) .sc-tile:last-child:nth-child(5) { grid-column:span 2; aspect-ratio:auto; } }
-@media (max-width: 760px) {
-  #case-d5 .sc-grid { grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:8px; }
-  #case-d5 .sc-tile.sc-big { grid-row:auto; aspect-ratio:16/10; }
-  #case-d5 .sc-group { margin-bottom:52px; }
-  #case-d5 .sc-cap { font-size:12px; left:10px; bottom:8px; }
-  #case-d5 .sc-grid:not(.sc-two) .sc-tile:last-child:nth-child(even) { grid-column:span 2; aspect-ratio:16/10; }
-}
 @media (max-width: 1180px) { .sc-br { display:none; } }
 #case-seocho .sc-group { margin-bottom: 72px; }
 #case-seocho .sc-head { display:flex; gap:20px; align-items:flex-start; margin-bottom:22px; padding-top:22px; border-top:1px solid rgba(255,255,255,0.08); }
@@ -271,6 +221,17 @@ h1[style*="clamp(52px"] { font-size: clamp(40px, 5vw, 72px) !important; line-hei
 .case-study-process li + li { margin-top: 12px; }
 .case-study-process strong { color: #f2efe9; }
 
+
+.d5-photo-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.d5-photo-grid img { aspect-ratio:4 / 3; object-fit:cover; }
+.d5-floor-case { margin-top:36px; padding-top:26px; border-top:1px solid rgba(255,255,255,.12); }
+.d5-floor-case h4 { margin:0 0 12px; color:#f2efe9; font-size:clamp(19px,2vw,26px); }
+.d5-more-photos { margin-top:18px; }
+.d5-more-photos summary { width:fit-content; padding:5px 0; color:#d9c18a; font-size:14px; cursor:pointer; }
+.d5-more-photos summary:focus-visible { outline:2px solid #d9c18a; outline-offset:3px; }
+.d5-more-photos .d5-photo-grid { margin-top:16px; }
+@media (max-width:760px) { .d5-photo-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; } }
+@media (max-width:480px) { .d5-photo-grid { grid-template-columns:minmax(0,1fr); } }
 .himart-overview img { aspect-ratio:16 / 10; object-fit:contain; }
 .himart-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
 .himart-tier { min-width:0; background:#141617; border:1px solid rgba(255,255,255,.13); border-radius:16px; overflow:hidden; }
@@ -1261,13 +1222,75 @@ a:hover { color:#eddcb0; }
   </sc-if>
   <!-- Case study: Flagship D5 -->
   <sc-if value="{{ showD5 }}" hint-placeholder-val="{{ false }}">
-  <section id="case-d5" style="padding:100px 56px 140px;">
-    <div style="display:flex; align-items:baseline; gap:16px; margin-bottom:16px;"><div style="font-family:'Manrope'; font-weight:800; font-size:15px; color:#d9c18a; letter-spacing:0.08em;">CASE 05</div><div style="height:1px; width:40px; background:#d9c18a;"></div><div style="font-size:13px; font-weight:600; letter-spacing:0.18em; color:#d9c18a; text-transform:uppercase;">Flagship Store · Dimension 5</div></div>
-    <h2 style="font-family:'Manrope'; font-weight:800; font-size:clamp(30px,3.6vw,44px); margin:0 0 16px; letter-spacing:-0.01em;">LG전자 플래그십 D5 정기 관리·연출</h2>
-    <div style="display:flex; gap:24px; flex-wrap:wrap; color:#a9a294; font-size:14.5px; margin-bottom:40px;"><span>LG전자 플래그십 D5 (강남 도산대로)</span><span style="color:#5c5648;">·</span><span>2025년 8월 오픈 · 지상 5층</span><span style="color:#5c5648;">·</span><span>정기 관리 담당</span></div>
-    <p style="color:#c9c3b6; font-size:15.5px; line-height:1.85; margin:0 0 64px; max-width:none; text-wrap:pretty;">D5(Dimension 5)는 LG전자가 기존 베스트샵 강남본점을 전면 리뉴얼해 2025년 8월 문을 연 플래그십 매장입니다.<br class="sc-br"> 연면적 약 2,700㎡, 지상 5층 규모로 1층 OLED 아트 라운지부터 5층 비전홀까지 LG전자의 기술과 브랜드 철학을 가장 프리미엄하게 경험하는 공간입니다.<br class="sc-br"> 이 매장의 주기적인 관리를 담당하며 층별 진열·연출 상태를 점검하고 시즌 테마에 맞춰 공간을 정비하고 있습니다.</p>
-    <div style="margin-bottom:80px;"><div style="font-size:13px; font-weight:600; letter-spacing:0.14em; color:#d9c18a; margin-bottom:14px; text-transform:uppercase;">Scope</div><div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px;"><div style="padding:22px; background:#141617; border:1px solid rgba(255,255,255,0.07); border-radius:16px;"><div style="font-family:'Manrope'; font-weight:700; font-size:15px; color:#d9c18a; margin-bottom:8px;">정기 관리</div><div style="font-size:14px; color:#a9a294; line-height:1.7;">플래그십 매장의 층별 진열·연출 상태를 주기적으로 점검하고 보완 사항 정비</div></div><div style="padding:22px; background:#141617; border:1px solid rgba(255,255,255,0.07); border-radius:16px;"><div style="font-family:'Manrope'; font-weight:700; font-size:15px; color:#d9c18a; margin-bottom:8px;">1F 웰컴 라운지</div><div style="font-size:14px; color:#a9a294; line-height:1.7;">T-OLED 아트월 라운지와 리셉션, 협업 전시존의 첫인상 관리</div></div><div style="padding:22px; background:#141617; border:1px solid rgba(255,255,255,0.07); border-radius:16px;"><div style="font-family:'Manrope'; font-weight:700; font-size:15px; color:#d9c18a; margin-bottom:8px;">쇼윈도·시즌 연출</div><div style="font-size:14px; color:#a9a294; line-height:1.7;">웨딩 페스타 등 시즌 테마에 맞춘 쇼윈도·입구 연출 운영</div></div><div style="padding:22px; background:#141617; border:1px solid rgba(255,255,255,0.07); border-radius:16px;"><div style="font-family:'Manrope'; font-weight:700; font-size:15px; color:#d9c18a; margin-bottom:8px;">임원 방문 대응</div><div style="font-size:14px; color:#a9a294; line-height:1.7;">방문 일정에 맞춘 사전 점검과 공간 정비</div></div></div></div>
-    <div><div style="font-size:13px; font-weight:600; letter-spacing:0.14em; color:#d9c18a; margin-bottom:14px; text-transform:uppercase;">Floor View</div><h3 style="font-family:'Manrope'; font-weight:700; font-size:22px; margin:0 0 40px; letter-spacing:-0.01em;">층별 현장 사진</h3><div class="d5-floor" data-n="5"><div class="sc-head"><span class="sc-num">1F</span><div><div class="sc-en">1F · WELCOME</div><div class="sc-ko">1층 웰컴 라운지</div><div class="sc-desc">T-OLED × LG ART FOR YOU 라운지와 리셉션, 협업 전시, 시즌 쇼윈도로 브랜드 첫인상을 구성</div></div></div><div class="d5-main"><img class="d5-main-img" src="assets/d5-1f-lounge-v1.webp" alt="T-OLED × ART FOR YOU 라운지"><span class="d5-cap">T-OLED × ART FOR YOU 라운지</span><span class="d5-count">1 / 5</span><button type="button" class="d5-nav d5-prev" aria-label="이전 사진">‹</button><button type="button" class="d5-nav d5-next" aria-label="다음 사진">›</button></div><div class="d5-strip-wrap"><button type="button" class="d5-snav d5-sprev" aria-label="썸네일 이전">‹</button><div class="d5-strip"><button type="button" class="d5-thumb" data-i="0" data-src="assets/d5-1f-lounge-v1.webp" data-cap="T-OLED × ART FOR YOU 라운지" data-active="1"><img src="assets/d5-1f-lounge-v1.webp" alt="T-OLED × ART FOR YOU 라운지" loading="lazy"></button><button type="button" class="d5-thumb" data-i="1" data-src="assets/d5-1f-reception-v1.webp" data-cap="리셉션 데스크"><img src="assets/d5-1f-reception-v1.webp" alt="리셉션 데스크" loading="lazy"></button><button type="button" class="d5-thumb" data-i="2" data-src="assets/d5-1f-xboom-v1.webp" data-cap="xboom × SUPER73 협업 전시"><img src="assets/d5-1f-xboom-v1.webp" alt="xboom × SUPER73 협업 전시" loading="lazy"></button><button type="button" class="d5-thumb" data-i="3" data-src="assets/d5-1f-window-v1.webp" data-cap="웨딩 페스타 쇼윈도"><img src="assets/d5-1f-window-v1.webp" alt="웨딩 페스타 쇼윈도" loading="lazy"></button><button type="button" class="d5-thumb" data-i="4" data-src="assets/d5-1f-window2-v1.webp" data-cap="쇼윈도 정면"><img src="assets/d5-1f-window2-v1.webp" alt="쇼윈도 정면" loading="lazy"></button></div><button type="button" class="d5-snav d5-snext" aria-label="썸네일 다음">›</button></div></div><div class="d5-floor" data-n="10"><div class="sc-head"><span class="sc-num">2F</span><div><div class="sc-en">2F · IT &amp; TV</div><div class="sc-ko">2층 IT·TV존</div><div class="sc-desc">미디어 실링 아래 IT·게이밍 체험 테이블과 올레드 evo 월, 홈시네마 체험룸으로 이어지는 IT·TV 체험 공간</div></div></div><div class="d5-main"><img class="d5-main-img" src="assets/d5-2f-it-v1.webp" alt="IT존 미디어 실링 & gram 월"><span class="d5-cap">IT존 미디어 실링 & gram 월</span><span class="d5-count">1 / 10</span><button type="button" class="d5-nav d5-prev" aria-label="이전 사진">‹</button><button type="button" class="d5-nav d5-next" aria-label="다음 사진">›</button></div><div class="d5-strip-wrap"><button type="button" class="d5-snav d5-sprev" aria-label="썸네일 이전">‹</button><div class="d5-strip"><button type="button" class="d5-thumb" data-i="0" data-src="assets/d5-2f-it-v1.webp" data-cap="IT존 미디어 실링 & gram 월" data-active="1"><img src="assets/d5-2f-it-v1.webp" alt="IT존 미디어 실링 & gram 월" loading="lazy"></button><button type="button" class="d5-thumb" data-i="1" data-src="assets/d5-2f-mirror-v1.webp" data-cap="미러 테이블 & xboom"><img src="assets/d5-2f-mirror-v1.webp" alt="미러 테이블 & xboom" loading="lazy"></button><button type="button" class="d5-thumb" data-i="2" data-src="assets/d5-2f-ultragear-v1.webp" data-cap="울트라기어 게이밍룸"><img src="assets/d5-2f-ultragear-v1.webp" alt="울트라기어 게이밍룸" loading="lazy"></button><button type="button" class="d5-thumb" data-i="3" data-src="assets/d5-2f-monitor-v1.webp" data-cap="모니터 체험 테이블"><img src="assets/d5-2f-monitor-v1.webp" alt="모니터 체험 테이블" loading="lazy"></button><button type="button" class="d5-thumb" data-i="4" data-src="assets/d5-2f-overview-v1.webp" data-cap="2층 전경"><img src="assets/d5-2f-overview-v1.webp" alt="2층 전경" loading="lazy"></button><button type="button" class="d5-thumb" data-i="5" data-src="assets/d5-2f-oledwall-v1.webp" data-cap="올레드 evo 월"><img src="assets/d5-2f-oledwall-v1.webp" alt="올레드 evo 월" loading="lazy"></button><button type="button" class="d5-thumb" data-i="6" data-src="assets/d5-2f-qned-v1.webp" data-cap="QNED 라인업"><img src="assets/d5-2f-qned-v1.webp" alt="QNED 라인업" loading="lazy"></button><button type="button" class="d5-thumb" data-i="7" data-src="assets/d5-2f-oledlounge-v1.webp" data-cap="OLED 라운지"><img src="assets/d5-2f-oledlounge-v1.webp" alt="OLED 라운지" loading="lazy"></button><button type="button" class="d5-thumb" data-i="8" data-src="assets/d5-2f-cinema-v1.webp" data-cap="홈시네마 체험룸"><img src="assets/d5-2f-cinema-v1.webp" alt="홈시네마 체험룸" loading="lazy"></button><button type="button" class="d5-thumb" data-i="9" data-src="assets/d5-2f-cinema2-v1.webp" data-cap="체험룸 정면"><img src="assets/d5-2f-cinema2-v1.webp" alt="체험룸 정면" loading="lazy"></button></div><button type="button" class="d5-snav d5-snext" aria-label="썸네일 다음">›</button></div></div><div class="d5-floor" data-n="16"><div class="sc-head"><span class="sc-num">3F</span><div><div class="sc-en">3F · HOME APPLIANCE</div><div class="sc-ko">3층 생활가전존</div><div class="sc-desc">냉장·세탁·공기·주방까지 생활가전 전 라인업을 실제 생활 동선에 맞춰 존별로 구성</div></div></div><div class="d5-main"><img class="d5-main-img" src="assets/d5-3f-signature-v1.webp" alt="LG SIGNATURE 라운지"><span class="d5-cap">LG SIGNATURE 라운지</span><span class="d5-count">1 / 16</span><button type="button" class="d5-nav d5-prev" aria-label="이전 사진">‹</button><button type="button" class="d5-nav d5-next" aria-label="다음 사진">›</button></div><div class="d5-strip-wrap"><button type="button" class="d5-snav d5-sprev" aria-label="썸네일 이전">‹</button><div class="d5-strip"><button type="button" class="d5-thumb" data-i="0" data-src="assets/d5-3f-signature-v1.webp" data-cap="LG SIGNATURE 라운지" data-active="1"><img src="assets/d5-3f-signature-v1.webp" alt="LG SIGNATURE 라운지" loading="lazy"></button><button type="button" class="d5-thumb" data-i="1" data-src="assets/d5-3f-air-v1.webp" data-cap="공기 케어 아일랜드"><img src="assets/d5-3f-air-v1.webp" alt="공기 케어 아일랜드" loading="lazy"></button><button type="button" class="d5-thumb" data-i="2" data-src="assets/d5-3f-dios-v1.webp" data-cap="DIOS Fit & Max 월"><img src="assets/d5-3f-dios-v1.webp" alt="DIOS Fit & Max 월" loading="lazy"></button><button type="button" class="d5-thumb" data-i="3" data-src="assets/d5-3f-tromm-v1.webp" data-cap="트롬 투명 OLED 큐브"><img src="assets/d5-3f-tromm-v1.webp" alt="트롬 투명 OLED 큐브" loading="lazy"></button><button type="button" class="d5-thumb" data-i="4" data-src="assets/d5-3f-washer-v1.webp" data-cap="트롬 세탁기 니치"><img src="assets/d5-3f-washer-v1.webp" alt="트롬 세탁기 니치" loading="lazy"></button><button type="button" class="d5-thumb" data-i="5" data-src="assets/d5-3f-kitchen-v1.webp" data-cap="DIOS 키친 월 (식기세척기·인덕션)"><img src="assets/d5-3f-kitchen-v1.webp" alt="DIOS 키친 월 (식기세척기·인덕션)" loading="lazy"></button><button type="button" class="d5-thumb" data-i="6" data-src="assets/d5-3f-puricare-v1.webp" data-cap="퓨리케어 정수기존"><img src="assets/d5-3f-puricare-v1.webp" alt="퓨리케어 정수기존" loading="lazy"></button><button type="button" class="d5-thumb" data-i="7" data-src="assets/d5-3f-oven-v1.webp" data-cap="광파오븐·전자레인지 니치"><img src="assets/d5-3f-oven-v1.webp" alt="광파오븐·전자레인지 니치" loading="lazy"></button><button type="button" class="d5-thumb" data-i="8" data-src="assets/d5-3f-styler-v1.webp" data-cap="스타일러 & 시스템 아이어닝"><img src="assets/d5-3f-styler-v1.webp" alt="스타일러 & 시스템 아이어닝" loading="lazy"></button><button type="button" class="d5-thumb" data-i="9" data-src="assets/d5-3f-cordzero-v1.webp" data-cap="코드제로 청소기 아일랜드"><img src="assets/d5-3f-cordzero-v1.webp" alt="코드제로 청소기 아일랜드" loading="lazy"></button><button type="button" class="d5-thumb" data-i="10" data-src="assets/d5-3f-trommwall-v1.webp" data-cap="트롬 오브제컬렉션 월"><img src="assets/d5-3f-trommwall-v1.webp" alt="트롬 오브제컬렉션 월" loading="lazy"></button><button type="button" class="d5-thumb" data-i="11" data-src="assets/d5-3f-laundry-v1.webp" data-cap="세탁·건조 라인업 가이드 월"><img src="assets/d5-3f-laundry-v1.webp" alt="세탁·건조 라인업 가이드 월" loading="lazy"></button><button type="button" class="d5-thumb" data-i="12" data-src="assets/d5-3f-overview-v1.webp" data-cap="3층 전경"><img src="assets/d5-3f-overview-v1.webp" alt="3층 전경" loading="lazy"></button><button type="button" class="d5-thumb" data-i="13" data-src="assets/d5-3f-airisland-v1.webp" data-cap="퓨리케어 공기 케어 아일랜드"><img src="assets/d5-3f-airisland-v1.webp" alt="퓨리케어 공기 케어 아일랜드" loading="lazy"></button><button type="button" class="d5-thumb" data-i="14" data-src="assets/d5-3f-whisen-v1.webp" data-cap="휘센 컷어웨이 쇼케이스"><img src="assets/d5-3f-whisen-v1.webp" alt="휘센 컷어웨이 쇼케이스" loading="lazy"></button><button type="button" class="d5-thumb" data-i="15" data-src="assets/d5-3f-stem-v1.webp" data-cap="DIOS STEM 냉장고 라인업"><img src="assets/d5-3f-stem-v1.webp" alt="DIOS STEM 냉장고 라인업" loading="lazy"></button></div><button type="button" class="d5-snav d5-snext" aria-label="썸네일 다음">›</button></div></div><div class="d5-floor" data-n="14"><div class="sc-head"><span class="sc-num">4F</span><div><div class="sc-en">4F · PREMIUM SHOWROOM</div><div class="sc-ko">4층 프리미엄 쇼룸</div><div class="sc-desc">MAGNIT 마이크로 LED와 SKS 키친 스위트, 드레스룸형 세탁 공간을 실제 주거처럼 꾸민 쇼룸과 웨딩 페스타·상담 라운지</div></div></div><div class="d5-main"><img class="d5-main-img" src="assets/d5-4f-magnit-v1.webp" alt="LG MAGNIT 마이크로 LED 쇼룸"><span class="d5-cap">LG MAGNIT 마이크로 LED 쇼룸</span><span class="d5-count">1 / 14</span><button type="button" class="d5-nav d5-prev" aria-label="이전 사진">‹</button><button type="button" class="d5-nav d5-next" aria-label="다음 사진">›</button></div><div class="d5-strip-wrap"><button type="button" class="d5-snav d5-sprev" aria-label="썸네일 이전">‹</button><div class="d5-strip"><button type="button" class="d5-thumb" data-i="0" data-src="assets/d5-4f-magnit-v1.webp" data-cap="LG MAGNIT 마이크로 LED 쇼룸" data-active="1"><img src="assets/d5-4f-magnit-v1.webp" alt="LG MAGNIT 마이크로 LED 쇼룸" loading="lazy"></button><button type="button" class="d5-thumb" data-i="1" data-src="assets/d5-4f-living-v1.webp" data-cap="DIOS 키친 & 리빙 쇼룸"><img src="assets/d5-4f-living-v1.webp" alt="DIOS 키친 & 리빙 쇼룸" loading="lazy"></button><button type="button" class="d5-thumb" data-i="2" data-src="assets/d5-4f-lounge-v1.webp" data-cap="상담 라운지 & 웨딩 페스타"><img src="assets/d5-4f-lounge-v1.webp" alt="상담 라운지 & 웨딩 페스타" loading="lazy"></button><button type="button" class="d5-thumb" data-i="3" data-src="assets/d5-4f-mustbest-v1.webp" data-cap="MUST & BEST 큐레이션"><img src="assets/d5-4f-mustbest-v1.webp" alt="MUST & BEST 큐레이션" loading="lazy"></button><button type="button" class="d5-thumb" data-i="4" data-src="assets/d5-4f-subscribe-v1.webp" data-cap="구독 전문케어 서비스존"><img src="assets/d5-4f-subscribe-v1.webp" alt="구독 전문케어 서비스존" loading="lazy"></button><button type="button" class="d5-thumb" data-i="5" data-src="assets/d5-4f-sks-v1.webp" data-cap="SKS 시그니처 키친 스위트"><img src="assets/d5-4f-sks-v1.webp" alt="SKS 시그니처 키친 스위트" loading="lazy"></button><button type="button" class="d5-thumb" data-i="6" data-src="assets/d5-4f-magnitwall-v1.webp" data-cap="MAGNIT 월 & 빌트인 라인"><img src="assets/d5-4f-magnitwall-v1.webp" alt="MAGNIT 월 & 빌트인 라인" loading="lazy"></button><button type="button" class="d5-thumb" data-i="7" data-src="assets/d5-4f-laundry-v1.webp" data-cap="드레스룸형 세탁 공간"><img src="assets/d5-4f-laundry-v1.webp" alt="드레스룸형 세탁 공간" loading="lazy"></button><button type="button" class="d5-thumb" data-i="8" data-src="assets/d5-4f-magnitlounge-v1.webp" data-cap="MAGNIT 라운지 전경"><img src="assets/d5-4f-magnitlounge-v1.webp" alt="MAGNIT 라운지 전경" loading="lazy"></button><button type="button" class="d5-thumb" data-i="9" data-src="assets/d5-4f-tvwall-v1.webp" data-cap="리빙 TV 월 & MUST & BEST"><img src="assets/d5-4f-tvwall-v1.webp" alt="리빙 TV 월 & MUST & BEST" loading="lazy"></button><button type="button" class="d5-thumb" data-i="10" data-src="assets/d5-4f-wedding-v1.webp" data-cap="웨딩 페스타 플라워 설치"><img src="assets/d5-4f-wedding-v1.webp" alt="웨딩 페스타 플라워 설치" loading="lazy"></button><button type="button" class="d5-thumb" data-i="11" data-src="assets/d5-4f-dioskitchen-v1.webp" data-cap="DIOS 오브제 키친"><img src="assets/d5-4f-dioskitchen-v1.webp" alt="DIOS 오브제 키친" loading="lazy"></button><button type="button" class="d5-thumb" data-i="12" data-src="assets/d5-4f-booth-v1.webp" data-cap="상담 부스"><img src="assets/d5-4f-booth-v1.webp" alt="상담 부스" loading="lazy"></button><button type="button" class="d5-thumb" data-i="13" data-src="assets/d5-4f-tables-v1.webp" data-cap="상담 라운지 테이블"><img src="assets/d5-4f-tables-v1.webp" alt="상담 라운지 테이블" loading="lazy"></button></div><button type="button" class="d5-snav d5-snext" aria-label="썸네일 다음">›</button></div></div></div>
+  <section id="case-d5" style="padding:100px 56px 140px;" aria-labelledby="d5-title">
+    <div class="case-study-content">
+      <div class="case-study-kicker">LG전자 플래그십 D5 · 강남 도산대로</div>
+      <h2 id="d5-title">플래그십 D5 층별 VMD와 시즌 쇼윈도</h2>
+      <p class="case-study-summary">아트 라운지에서 IT·TV 체험존, 생활가전존, 프리미엄 쇼룸으로 이어지는 플래그십입니다. 층마다 제품을 경험하는 방식에 맞춰 진열과 연출 상태를 정기적으로 점검하고, 시즌에는 쇼윈도와 입구 연출을 정비했습니다.</p>
+
+      <dl class="case-study-facts">
+        <div><dt>매장 오픈</dt><dd>2025년 8월</dd></div>
+        <div><dt>매장 규모</dt><dd>지상 5층 · 연면적 약 2,700㎡</dd></div>
+        <div><dt>담당 범위</dt><dd>층별 진열·연출 정기 점검 및 정비, 시즌 쇼윈도·입구 연출 운영, 임원 방문 전 사전 점검</dd></div>
+      </dl>
+
+      <div>
+        <h3>시즌 연출 · 웨딩 페스타 쇼윈도</h3>
+        <p class="case-study-summary">1층은 쇼윈도 정면과 입구에서 웨딩 페스타 테마가 어떻게 보이는지 확인하며 연출을 정비했습니다. 4층 상담 라운지의 플라워 설치는 같은 시즌 테마가 매장 안에서 어떻게 이어지는지 보여줍니다.</p>
+        <div class="d5-photo-grid">
+          <sc-for list="{{ d5Season }}" as="photo" hint-placeholder-count="3">
+            <figure>
+              <button type="button" class="case-study-visual" aria-label="{{ photo.zoomLabel }}" sc-camel-on-click="{{ photo.onClick }}">
+                <img src="{{ photo.src }}" alt="{{ photo.label }}" loading="lazy">
+              </button>
+              <figcaption>{{ photo.label }}</figcaption>
+            </figure>
+          </sc-for>
+        </div>
+      </div>
+
+      <div class="case-study-part">
+        <h3>층별 진열·연출</h3>
+        <sc-for list="{{ d5Floors }}" as="floor" hint-placeholder-count="4">
+          <article class="d5-floor-case">
+            <h4>{{ floor.title }}</h4>
+            <p class="case-study-summary">{{ floor.desc }}</p>
+            <div class="case-study-pair">
+              <sc-for list="{{ floor.primary }}" as="photo" hint-placeholder-count="2">
+                <figure>
+                  <button type="button" class="case-study-visual" aria-label="{{ photo.zoomLabel }}" sc-camel-on-click="{{ photo.onClick }}">
+                    <img src="{{ photo.src }}" alt="{{ photo.label }}" loading="lazy">
+                  </button>
+                  <figcaption>{{ photo.label }}</figcaption>
+                </figure>
+              </sc-for>
+            </div>
+            <details class="d5-more-photos">
+              <summary>{{ floor.moreLabel }}</summary>
+              <div class="d5-photo-grid">
+                <sc-for list="{{ floor.more }}" as="photo" hint-placeholder-count="3">
+                  <figure>
+                    <button type="button" class="case-study-visual" aria-label="{{ photo.zoomLabel }}" sc-camel-on-click="{{ photo.onClick }}">
+                      <img src="{{ photo.src }}" alt="{{ photo.label }}" loading="lazy">
+                    </button>
+                    <figcaption>{{ photo.label }}</figcaption>
+                  </figure>
+                </sc-for>
+              </div>
+            </details>
+          </article>
+        </sc-for>
+      </div>
+
+      <div class="case-study-part">
+        <h3>현장에서 맡은 일</h3>
+        <ul class="case-study-process">
+          <li><strong>정기 점검과 정비</strong> · 웰컴 라운지, 체험존, 생활가전존, 쇼룸의 진열과 연출 상태를 확인하고 보완했습니다.</li>
+          <li><strong>시즌 연출 운영</strong> · 웨딩 페스타 등 시즌 테마에 맞춰 쇼윈도와 입구의 연출을 정비했습니다.</li>
+          <li><strong>방문 일정 대응</strong> · 임원 방문 일정에 맞춰 공간을 사전 점검하고 연출 상태를 정비했습니다.</li>
+        </ul>
+      </div>
+    </div>
   </section>
   </sc-if>
   <!-- Case study: Interior -->
@@ -1590,51 +1613,103 @@ class Component extends DCLogic {
       showSeocho: this.state.openCase === 'seocho',
       showD5: this.state.openCase === 'd5',
       showInt: this.state.openCase === 'int',
-      openD542: () => this.openLightbox('assets/d5-4f-wedding-v1.webp'),
-      openD543: () => this.openLightbox('assets/d5-4f-dioskitchen-v1.webp'),
-      openD544: () => this.openLightbox('assets/d5-4f-booth-v1.webp'),
-      openD545: () => this.openLightbox('assets/d5-4f-tables-v1.webp'),
-      openD537: () => this.openLightbox('assets/d5-4f-sks-v1.webp'),
-      openD538: () => this.openLightbox('assets/d5-4f-magnitwall-v1.webp'),
-      openD539: () => this.openLightbox('assets/d5-4f-laundry-v1.webp'),
-      openD540: () => this.openLightbox('assets/d5-4f-magnitlounge-v1.webp'),
-      openD541: () => this.openLightbox('assets/d5-4f-tvwall-v1.webp'),
-      openD532: () => this.openLightbox('assets/d5-4f-magnit-v1.webp'),
-      openD533: () => this.openLightbox('assets/d5-4f-living-v1.webp'),
-      openD534: () => this.openLightbox('assets/d5-4f-lounge-v1.webp'),
-      openD535: () => this.openLightbox('assets/d5-4f-mustbest-v1.webp'),
-      openD536: () => this.openLightbox('assets/d5-4f-subscribe-v1.webp'),
-      openD529: () => this.openLightbox('assets/d5-3f-airisland-v1.webp'),
-      openD530: () => this.openLightbox('assets/d5-3f-whisen-v1.webp'),
-      openD531: () => this.openLightbox('assets/d5-3f-stem-v1.webp'),
-      openD526: () => this.openLightbox('assets/d5-3f-trommwall-v1.webp'),
-      openD527: () => this.openLightbox('assets/d5-3f-laundry-v1.webp'),
-      openD528: () => this.openLightbox('assets/d5-3f-overview-v1.webp'),
-      openD521: () => this.openLightbox('assets/d5-3f-kitchen-v1.webp'),
-      openD522: () => this.openLightbox('assets/d5-3f-puricare-v1.webp'),
-      openD523: () => this.openLightbox('assets/d5-3f-oven-v1.webp'),
-      openD524: () => this.openLightbox('assets/d5-3f-styler-v1.webp'),
-      openD525: () => this.openLightbox('assets/d5-3f-cordzero-v1.webp'),
-      openD516: () => this.openLightbox('assets/d5-3f-signature-v1.webp'),
-      openD517: () => this.openLightbox('assets/d5-3f-air-v1.webp'),
-      openD518: () => this.openLightbox('assets/d5-3f-dios-v1.webp'),
-      openD519: () => this.openLightbox('assets/d5-3f-tromm-v1.webp'),
-      openD520: () => this.openLightbox('assets/d5-3f-washer-v1.webp'),
-      openD511: () => this.openLightbox('assets/d5-2f-mirror-v1.webp'),
-      openD512: () => this.openLightbox('assets/d5-2f-ultragear-v1.webp'),
-      openD513: () => this.openLightbox('assets/d5-2f-oledlounge-v1.webp'),
-      openD514: () => this.openLightbox('assets/d5-2f-qned-v1.webp'),
-      openD515: () => this.openLightbox('assets/d5-2f-oledwall-v1.webp'),
-      openD56: () => this.openLightbox('assets/d5-2f-it-v1.webp'),
-      openD57: () => this.openLightbox('assets/d5-2f-overview-v1.webp'),
-      openD58: () => this.openLightbox('assets/d5-2f-cinema-v1.webp'),
-      openD59: () => this.openLightbox('assets/d5-2f-cinema2-v1.webp'),
-      openD510: () => this.openLightbox('assets/d5-2f-monitor-v1.webp'),
-      openD51: () => this.openLightbox('assets/d5-1f-lounge-v1.webp'),
-      openD52: () => this.openLightbox('assets/d5-1f-reception-v1.webp'),
-      openD53: () => this.openLightbox('assets/d5-1f-xboom-v1.webp'),
-      openD54: () => this.openLightbox('assets/d5-1f-window-v1.webp'),
-      openD55: () => this.openLightbox('assets/d5-1f-window2-v1.webp'),
+      d5Season: [
+        { src: "assets/d5-1f-window-v1.webp", label: "1F · 웨딩 페스타 쇼윈도" },
+        { src: "assets/d5-1f-window2-v1.webp", label: "1F · 쇼윈도 정면" },
+        { src: "assets/d5-4f-wedding-v1.webp", label: "4F · 상담 라운지 웨딩 플라워 설치" },
+      ].map(photo => ({
+        ...photo,
+        zoomLabel: photo.label + ' 사진 확대',
+        onClick: () => this.openLightbox(photo.src)
+      })),
+      d5Floors: [
+        {
+          title: "1F · 웰컴 라운지",
+          desc: "T-OLED × LG ART FOR YOU 라운지, 리셉션, xboom × SUPER73 협업 전시가 방문객을 맞이하는 층입니다. 입구와 리셉션 주변, 전시의 진열 상태를 점검했습니다.",
+          primary: [
+            { src: "assets/d5-1f-lounge-v1.webp", label: "T-OLED × ART FOR YOU 라운지" },
+            { src: "assets/d5-1f-xboom-v1.webp", label: "xboom × SUPER73 협업 전시" },
+          ],
+          more: [
+            { src: "assets/d5-1f-reception-v1.webp", label: "리셉션 데스크" },
+          ]
+        },
+        {
+          title: "2F · IT·TV 체험존",
+          desc: "미디어 실링 아래 gram·게이밍·모니터 체험 테이블이 있고, 올레드 evo 월과 홈시네마 체험룸으로 이어집니다. 제품을 직접 비교하거나 체험하는 구역별로 전시 상태를 확인했습니다.",
+          primary: [
+            { src: "assets/d5-2f-it-v1.webp", label: "IT존 미디어 실링 & gram 월" },
+            { src: "assets/d5-2f-cinema-v1.webp", label: "홈시네마 체험룸" },
+          ],
+          more: [
+            { src: "assets/d5-2f-mirror-v1.webp", label: "미러 테이블 & xboom" },
+            { src: "assets/d5-2f-ultragear-v1.webp", label: "울트라기어 게이밍룸" },
+            { src: "assets/d5-2f-monitor-v1.webp", label: "모니터 체험 테이블" },
+            { src: "assets/d5-2f-overview-v1.webp", label: "2층 전경" },
+            { src: "assets/d5-2f-oledwall-v1.webp", label: "올레드 evo 월" },
+            { src: "assets/d5-2f-qned-v1.webp", label: "QNED 라인업" },
+            { src: "assets/d5-2f-oledlounge-v1.webp", label: "OLED 라운지" },
+            { src: "assets/d5-2f-cinema2-v1.webp", label: "체험룸 정면" },
+          ]
+        },
+        {
+          title: "3F · 생활가전존",
+          desc: "LG SIGNATURE 라운지에서 DIOS 주방, 트롬 세탁·건조, 스타일러, 퓨리케어 등 생활가전 전시로 이어집니다. 주방이나 세탁 공간처럼 제품의 쓰임이 드러나는 전시를 중심으로 진열 상태를 점검했습니다.",
+          primary: [
+            { src: "assets/d5-3f-signature-v1.webp", label: "LG SIGNATURE 라운지" },
+            { src: "assets/d5-3f-kitchen-v1.webp", label: "DIOS 키친 월 (식기세척기·인덕션)" },
+          ],
+          more: [
+            { src: "assets/d5-3f-air-v1.webp", label: "공기 케어 아일랜드" },
+            { src: "assets/d5-3f-dios-v1.webp", label: "DIOS Fit & Max 월" },
+            { src: "assets/d5-3f-tromm-v1.webp", label: "트롬 투명 OLED 큐브" },
+            { src: "assets/d5-3f-washer-v1.webp", label: "트롬 세탁기 니치" },
+            { src: "assets/d5-3f-puricare-v1.webp", label: "퓨리케어 정수기존" },
+            { src: "assets/d5-3f-oven-v1.webp", label: "광파오븐·전자레인지 니치" },
+            { src: "assets/d5-3f-styler-v1.webp", label: "스타일러 & 시스템 아이어닝" },
+            { src: "assets/d5-3f-cordzero-v1.webp", label: "코드제로 청소기 아일랜드" },
+            { src: "assets/d5-3f-trommwall-v1.webp", label: "트롬 오브제컬렉션 월" },
+            { src: "assets/d5-3f-laundry-v1.webp", label: "세탁·건조 라인업 가이드 월" },
+            { src: "assets/d5-3f-overview-v1.webp", label: "3층 전경" },
+            { src: "assets/d5-3f-airisland-v1.webp", label: "퓨리케어 공기 케어 아일랜드" },
+            { src: "assets/d5-3f-whisen-v1.webp", label: "휘센 컷어웨이 쇼케이스" },
+            { src: "assets/d5-3f-stem-v1.webp", label: "DIOS STEM 냉장고 라인업" },
+          ]
+        },
+        {
+          title: "4F · 프리미엄 쇼룸",
+          desc: "MAGNIT 라운지, SKS 키친 스위트, 드레스룸형 세탁 공간에서 가전을 실제 주거 공간처럼 경험할 수 있습니다. 쇼룸과 상담 라운지의 진열·연출 상태를 점검했습니다.",
+          primary: [
+            { src: "assets/d5-4f-magnitlounge-v1.webp", label: "MAGNIT 라운지 전경" },
+            { src: "assets/d5-4f-sks-v1.webp", label: "SKS 시그니처 키친 스위트" },
+          ],
+          more: [
+            { src: "assets/d5-4f-magnit-v1.webp", label: "LG MAGNIT 마이크로 LED 쇼룸" },
+            { src: "assets/d5-4f-living-v1.webp", label: "DIOS 키친 & 리빙 쇼룸" },
+            { src: "assets/d5-4f-lounge-v1.webp", label: "상담 라운지 & 웨딩 페스타" },
+            { src: "assets/d5-4f-mustbest-v1.webp", label: "MUST & BEST 큐레이션" },
+            { src: "assets/d5-4f-subscribe-v1.webp", label: "구독 전문케어 서비스존" },
+            { src: "assets/d5-4f-magnitwall-v1.webp", label: "MAGNIT 월 & 빌트인 라인" },
+            { src: "assets/d5-4f-laundry-v1.webp", label: "드레스룸형 세탁 공간" },
+            { src: "assets/d5-4f-tvwall-v1.webp", label: "리빙 TV 월 & MUST & BEST" },
+            { src: "assets/d5-4f-dioskitchen-v1.webp", label: "DIOS 오브제 키친" },
+            { src: "assets/d5-4f-booth-v1.webp", label: "상담 부스" },
+            { src: "assets/d5-4f-tables-v1.webp", label: "상담 라운지 테이블" },
+          ]
+        },
+      ].map(floor => {
+        const withZoom = photo => ({
+          ...photo,
+          zoomLabel: photo.label + ' 사진 확대',
+          onClick: () => this.openLightbox(photo.src)
+        });
+        return {
+          ...floor,
+          primary: floor.primary.map(withZoom),
+          more: floor.more.map(withZoom),
+          moreLabel: '현장 사진 ' + floor.more.length + '장 더 보기'
+        };
+      }),
       openSc30: () => this.openLightbox('assets/seocho-artforyou-v1.webp'),
       openSc31: () => this.openLightbox('assets/seocho-library-v1.webp'),
       openSc32: () => this.openLightbox('assets/seocho-welcome-v1.webp'),
@@ -1737,7 +1812,7 @@ class Component extends DCLogic {
         { tag: 'Space Planning', client: 'LG전자 베스트샵 제주본점', title: 'JEJU Family Lounge', year: '2026', desc: '1층 유휴 공간을 제주 자연 포토존과 플레이·북카페 라운지로 재구성. 기획부터 2026년 10월 시공 완료까지.', placeholder: '시공 완료 사진', chips: ['공간 기획','동선 설계','현장 연출'], image: 'assets/jeju-done-008.jpg', onClick: () => this.openCase('jeju') },
         { tag: 'Styling', client: 'LG전자 베스트샵 동대문점', title: '구독존·생활씬 소품 연출', year: '2026', desc: '카페를 오가는 고객이 가전 구독을 접하도록 주방·거실·드레스룸의 생활씬을 구성하고, 소품 제안부터 현장 연출까지 진행.', placeholder: '현장 연출 완료', chips: ['구독존','생활씬','소품 기획'], image: 'assets/ddm-016.jpg', onClick: () => this.openCase('ddm') },
         { tag: 'Event', client: '롯데하이마트', title: '하이마트 56개점 행사존 VMD', year: '2026', desc: 'LG전자 SALE 연출물 7종의 시안을 작업하고, 대형·중형·소형점 조성안을 56개점에 배포해 현장 연출과 점검을 진행.', placeholder: '현장 연출 완료', chips: ['규모별 조성안','제작 시안','56개점'], image: 'assets/himart-thumb.jpg', onClick: () => this.openCase('himart') },
-        { tag: 'Flagship', client: 'LG전자 플래그십 D5(강남)', title: '플래그십 D5 정기 관리', year: '2023–현재', desc: 'LG전자 최상위 프리미엄 매장인 플래그십 D5의 층별 진열·연출을 주기적으로 관리하고 임원 방문에 대응.', placeholder: 'STORE PHOTO\n1600×1200', chips: ['Flagship','정기 관리','임원 방문'], image: 'assets/d5-4f-magnitlounge-v1.webp', onClick: () => this.openCase('d5') },
+        { tag: 'Flagship', client: 'LG전자 플래그십 D5(강남)', title: '플래그십 D5 층별 VMD와 시즌 쇼윈도', year: '정기 운영', desc: '웰컴 라운지부터 프리미엄 쇼룸까지 층별 연출을 점검·정비하고, 웨딩 페스타 시즌 쇼윈도와 입구 연출을 운영.', placeholder: '현장 사진', chips: ['층별 VMD','웨딩 페스타','시즌 쇼윈도'], image: 'assets/d5-4f-magnitlounge-v1.webp', onClick: () => this.openCase('d5') },
         { tag: 'Premium', client: 'LG전자 베스트샵 서초본점', title: '임원 방문 대비 매장 프리미엄화', year: '2026', desc: '임원 방문에 맞춰 TV·SIGNATURE·구독·웨딩 존 등 전 매장을 점검하고, 프리미엄 브랜드 경험이 이어지도록 연출을 정비.', placeholder: 'STORE PHOTO', chips: ['매장 점검','존별 연출','임원 방문'], image: 'assets/seocho-tv-v1.webp', onClick: () => this.openCase('seocho') },
         { tag: 'Interior', client: '초읍 크리스탈 산부인과·피부과 외', title: '실내건축 설계·시공', year: '2009', desc: '병원 등 상업 공간의 콘셉트 기획부터 조닝·도면 설계, 마감재 선정과 현장 시공까지 직접 진행한 인테리어 프로젝트.', placeholder: 'INTERIOR', chips: ['설계','시공','조닝'], image: 'assets/int-thumb-v1.webp', onClick: () => this.openCase('int') },
       ]),
