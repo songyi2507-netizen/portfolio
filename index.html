@@ -183,6 +183,7 @@ h1[style*="clamp(52px"] { font-size: clamp(40px, 5vw, 72px) !important; line-hei
   color:#c9c3b6; font-size:17px; line-height:1.8;
   max-inline-size:48em; margin:0 0 28px; text-wrap:balance;
 }
+#case-hyundai .case-study-pair + .case-study-pair {margin-top:24px;} @media(max-width:760px){#case-hyundai {padding:70px 20px 90px !important;}}
 .career-highlights {display:flex; flex-wrap:wrap; gap:18px 42px; margin:28px 0 0; padding-top:24px; border-top:1px solid rgba(255,255,255,.12); max-width:760px;} .career-highlights > div {display:grid; gap:5px;} .career-highlights strong {font-size:clamp(20px,2.7vw,34px); font-weight:800; color:#d9c18a; line-height:1.15;} .career-highlights span {font-size:13px;color:#a9a294;} .retail-experience {margin-top:36px; padding:24px; border:1px solid rgba(255,255,255,.12); border-radius:16px; background:#141617;} .retail-experience h3 {margin:0 0 18px; font-size:20px;} .retail-experience-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;} .retail-experience-grid div {padding-top:12px;border-top:1px solid rgba(255,255,255,.12);} .retail-experience-grid strong {display:block;color:#f2efe9;font-size:15px;margin-bottom:7px;} .retail-experience-grid p {margin:0;color:#a9a294;font-size:14px;line-height:1.6;word-break:keep-all;}
 .project-detail-link {
   border: 0; background: none; padding: 0; color: #d9c18a; font: inherit; font-weight: 700;
@@ -1132,6 +1133,52 @@ a:hover { color:#eddcb0; }
   </sc-if>
 
 
+  <!-- Case study: The Hyundai Seoul -->
+  <sc-if value="{{ showHyundai }}" hint-placeholder-val="{{ false }}">
+  <section id="case-hyundai" style="padding:100px 56px 140px;" aria-labelledby="hyundai-title">
+    <div class="case-study-content">
+      <div class="case-study-kicker">더현대 서울 · LG전자 플래그십 리뉴얼</div>
+      <h2 id="hyundai-title">THE HYUNDAI SEOUL<br>프리미엄 리테일 VMD</h2>
+      <p class="case-study-summary">더현대 서울 LG전자 플래그십 리뉴얼 오픈 프로젝트에 참여했습니다. D5의 소품 연출 가이드를 바탕으로 프리미엄 주방과 생활 공간, VIP 상담 라운지에 어울리는 소품 연출을 진행하고 오픈 제작물의 시안 방향과 제작·발주를 조율했습니다.</p>
+      <dl class="case-study-facts">
+        <div><dt>기간</dt><dd>2026년 9월 · 리뉴얼 오픈 및 추가 연출</dd></div>
+        <div><dt>프로젝트 소속</dt><dd>VMD Plus · LG전자 리테일 프로젝트</dd></div>
+        <div><dt>본인 담당</dt><dd>소품 연출 참여·수급 지원, 오픈 연출물 시안 방향 전달, 제작 승인 및 발주 조율</dd></div>
+      </dl>
+      <figure><button type="button" class="case-study-visual case-study-cover" aria-label="VIP 상담 라운지 사진 확대" sc-camel-on-click="{{ openHyundai7 }}"><img src="assets/hyundai-vip-lounge.webp" alt="상담 라운지의 테이블·화병·오브제 연출"></button><figcaption>VIP 상담 라운지 · 상담 라운지의 테이블·화병·오브제 연출</figcaption></figure>
+      <div class="case-study-part">
+        <h3>프로젝트 방향 · 프리미엄 브랜드 경험</h3>
+        <p class="case-study-summary">D5의 연출 기준과 매장의 기존 소재·컬러를 바탕으로, 제품만 전시하는 공간을 넘어 고객이 실제 라이프스타일을 떠올릴 수 있도록 존별 소품을 구성했습니다. 리테일디자인팀 피드백에 따라 소품 품목과 수량을 조정하고 오픈 일정에 맞춰 수급과 연출을 진행했습니다.</p>
+      </div>
+      <div class="case-study-part">
+        <h3>VIP Consulting Lounge</h3>
+        <p class="case-study-summary">상담 라운지의 뉴트럴 톤과 차분한 가구 구성에 화병·플라워·책 등 테이블 소품을 더해 고객이 편안하게 머무를 수 있는 생활 공간의 인상을 완성했습니다. 9월 추가 소품 연출까지 진행된 사례입니다.</p>
+        <div class="case-study-pair"><figure><button type="button" class="case-study-visual" aria-label="VIP 상담 라운지 입구 사진 확대" sc-camel-on-click="{{ openHyundai5 }}"><img src="assets/hyundai-vip-entry.jpeg" alt="VIP Consulting Lounge 진입부 전경" loading="lazy"></button><figcaption>VIP 상담 라운지 입구 · VIP Consulting Lounge 진입부 전경</figcaption></figure><figure><button type="button" class="case-study-visual" aria-label="VIP 상담 라운지 사진 확대" sc-camel-on-click="{{ openHyundai7 }}"><img src="assets/hyundai-vip-lounge.webp" alt="상담 라운지의 테이블·화병·오브제 연출" loading="lazy"></button><figcaption>VIP 상담 라운지 · 상담 라운지의 테이블·화병·오브제 연출</figcaption></figure></div>
+      </div>
+      <div class="case-study-part">
+        <h3>SKS &amp; Objet Collection · 키친 라이프스타일</h3>
+        <p class="case-study-summary">SKS의 메탈·스톤 소재와 오브제컬렉션의 간결한 주방 구성에 맞춰 과하지 않은 오브제와 생활 소품을 배치한 공간입니다. 고객이 제품과 주방의 전체 분위기를 함께 경험할 수 있도록 연출했습니다.</p>
+        <div class="case-study-pair"><figure><button type="button" class="case-study-visual" aria-label="SKS 키친 아일랜드 사진 확대" sc-camel-on-click="{{ openHyundai0 }}"><img src="assets/hyundai-sks-kitchen.webp" alt="프리미엄 키친 공간의 아일랜드 소품 연출" loading="lazy"></button><figcaption>SKS 키친 아일랜드 · 프리미엄 키친 공간의 아일랜드 소품 연출</figcaption></figure><figure><button type="button" class="case-study-visual" aria-label="오브제컬렉션 키친 사진 확대" sc-camel-on-click="{{ openHyundai1 }}"><img src="assets/hyundai-objet-kitchen.webp" alt="트레이·오브제·책을 활용한 주방 생활씬" loading="lazy"></button><figcaption>오브제컬렉션 키친 · 트레이·오브제·책을 활용한 주방 생활씬</figcaption></figure></div>
+      </div>
+      <div class="case-study-part">
+        <h3>제품 체험 디테일 · 냉장고·와인셀러·드레스룸</h3>
+        <p class="case-study-summary">냉장고 고내의 식재료와 음료, 와인셀러의 와인, 드레스룸 의류와 오브제 등 제품의 사용 맥락을 보여주는 세부 연출입니다.</p>
+        <div class="case-study-pair"><figure><button type="button" class="case-study-visual" aria-label="냉장고 고내 연출 사진 확대" sc-camel-on-click="{{ openHyundai2 }}"><img src="assets/hyundai-refrigerator.webp" alt="제품 내부 식재료와 음료 배치" loading="lazy"></button><figcaption>냉장고 고내 연출 · 제품 내부 식재료와 음료 배치</figcaption></figure><figure><button type="button" class="case-study-visual" aria-label="SKS 냉장고 고내 연출 사진 확대" sc-camel-on-click="{{ openHyundai3 }}"><img src="assets/hyundai-sks-refrigerator.webp" alt="선반과 도어 공간을 활용한 식재료·음료 배치" loading="lazy"></button><figcaption>SKS 냉장고 고내 연출 · 선반과 도어 공간을 활용한 식재료·음료 배치</figcaption></figure><figure><button type="button" class="case-study-visual" aria-label="와인셀러 연출 사진 확대" sc-camel-on-click="{{ openHyundai4 }}"><img src="assets/hyundai-winecellar.webp" alt="와인셀러 선반별 와인 배치" loading="lazy"></button><figcaption>와인셀러 연출 · 와인셀러 선반별 와인 배치</figcaption></figure><figure><button type="button" class="case-study-visual" aria-label="드레스룸 생활씬 사진 확대" sc-camel-on-click="{{ openHyundai6 }}"><img src="assets/hyundai-dressing.jpeg" alt="의류·패브릭·오브제로 구성한 드레스룸" loading="lazy"></button><figcaption>드레스룸 생활씬 · 의류·패브릭·오브제로 구성한 드레스룸</figcaption></figure></div>
+      </div>
+      <div class="case-study-part">
+        <h3>기획 기준에서 현장 실행까지</h3>
+        <div class="retail-experience-grid">
+          <div><strong>01 · 브랜드 기준</strong><p>D5 소품 연출 가이드와 공간별 생활씬 구성 검토</p></div>
+          <div><strong>02 · 협의 및 수급</strong><p>리테일디자인팀 피드백 반영, 소품 조정 및 구매 지원</p></div>
+          <div><strong>03 · 오픈 실행</strong><p>오픈 배너·바닥 연출물 시안 방향 전달, 제작 승인·발주 조율</p></div>
+          <div><strong>04 · 추가 연출</strong><p>VIP 상담 라운지 소품 연출 완료</p></div>
+        </div>
+        <p class="case-study-summary" style="margin-top:28px;color:#a9a294;font-size:14px;">위 사진은 리뉴얼 매장의 완료 현장입니다. 전체 인테리어 및 집기 설계가 아닌 VMD 소품 연출과 오픈 지원에 대한 프로젝트 참여 사례입니다.</p>
+      </div>
+    </div>
+  </section>
+  </sc-if>
+
   <!-- Case study: JEJU Family Lounge -->
   <sc-if value="{{ showJeju }}" hint-placeholder-val="{{ false }}">
   <section id="case-jeju" style="padding:100px 56px 140px;" aria-labelledby="jeju-title">
@@ -1657,6 +1704,15 @@ class Component extends DCLogic {
         const imgs = { vts: ['vts-1','vts-2','vts-3','vts-4','vts-5','vts-6'], vboard: ['vb-1','vb-2','vb-3','vb-4'], shorts: ['hs-1','hs-2','hs-3','hs-4'] };
         return L.map(s => ({ ...s, hasFlow: s.flow.length > 0, onOpen: () => this.openCase(s.key),
           features: s.features.map((f, i) => ({ ...f, img: 'assets/' + imgs[s.key][i] + '.png', onClick: () => this.openLightbox('assets/' + imgs[s.key][i] + '.png') })) })); })(),
+      showHyundai: this.state.openCase === 'hyundai',
+      openHyundai0: () => this.openLightbox('assets/hyundai-sks-kitchen.webp'),
+      openHyundai1: () => this.openLightbox('assets/hyundai-objet-kitchen.webp'),
+      openHyundai2: () => this.openLightbox('assets/hyundai-refrigerator.webp'),
+      openHyundai3: () => this.openLightbox('assets/hyundai-sks-refrigerator.webp'),
+      openHyundai4: () => this.openLightbox('assets/hyundai-winecellar.webp'),
+      openHyundai5: () => this.openLightbox('assets/hyundai-vip-entry.jpeg'),
+      openHyundai6: () => this.openLightbox('assets/hyundai-dressing.jpeg'),
+      openHyundai7: () => this.openLightbox('assets/hyundai-vip-lounge.webp'),
       showJeju: this.state.openCase === 'jeju',
       showSystem: ['vts','vboard','shorts'].includes(this.state.openCase),
       showDdm: this.state.openCase === 'ddm',
@@ -1822,6 +1878,7 @@ class Component extends DCLogic {
       closeLightbox: () => this._back('lightbox', () => this.setState({ lightboxSrc: null })),
       marqueeItems: (() => { const b = ['AUTOCAD','PHOTOSHOP','ILLUSTRATOR','전산응용건축제도기능사','컴퓨터그래픽스운용기능사','LG전자','HSAD','VMD-PLUS']; return b.concat(b); })(),
       projects: this.decorate([
+        { tag: 'Department Store', client: '더현대 서울 · LG전자 플래그십', title: '프리미엄 리테일 VMD', year: '2026', desc: '리뉴얼 오픈에 맞춘 프리미엄 키친·생활씬·VIP 상담 라운지 소품 연출 및 오픈 제작물 승인·발주 조율.', placeholder: 'VIP Consulting Lounge · 현장 완료', chips: ['백화점 리테일','VIP 라운지','프리미엄 스타일링'], image: 'assets/hyundai-vip-lounge.webp', imageAlt: '더현대 서울 LG전자 VIP 상담 라운지', onClick: () => this.openCase('hyundai') },
         { tag: 'Space Planning', client: 'LG전자 베스트샵 제주본점', title: 'JEJU Family Lounge', year: '2026', desc: '1층 유휴 공간을 제주 자연 포토존과 플레이·북카페 라운지로 재구성. 기획부터 2026년 10월 시공 완료까지.', placeholder: '북카페 서가 · 시공 완료', chips: ['고객 경험','지역 브랜딩','식재·FF&E','AI 시안'], image: 'assets/jeju-done-006.jpg', imageAlt: '제주 Family Lounge 북카페 서가', onClick: () => this.openCase('jeju') },
         { tag: 'Event', client: '롯데하이마트', title: '하이마트 LG전자 SALE 행사존 VMD', year: '2026', desc: 'LG전자 SALE 연출물 7종의 시안을 작업하고, 대형·중형·소형점 조성안을 배포하고 현장 연출과 점검을 진행.', placeholder: '현장 연출 완료', chips: ['디자인 매뉴얼','다점포 표준화','현장 품질 검수'], image: 'assets/himart-gaebong.jpg', onClick: () => this.openCase('himart') },
         { tag: 'Premium', client: 'LG전자 베스트샵 서초본점', title: '프리미엄 브랜드 경험 개선', year: '2026', desc: 'TV·SIGNATURE·구독·웨딩 등 주요 존의 진열·사인·소품을 정비해 일관된 프리미엄 브랜드 경험을 관리.', placeholder: 'STORE PHOTO', chips: ['브랜드 경험','존별 스타일링','품질 관리'], image: 'assets/seocho-tv-v1.webp', onClick: () => this.openCase('seocho') },
@@ -1858,7 +1915,8 @@ class Component extends DCLogic {
           groups: [
             { title: '매장 오픈·리뉴얼 운영', items: [
               '영업팀 오픈 일정에 맞춰 연출 일정을 조율하고, 담당자 배치와 제작물 준비를 관리',
-              '리뉴얼 매장의 공간 콘셉트와 소품을 제안하고, 견적·광고주 승인부터 현장 적용까지 진행'
+              '리뉴얼 매장의 공간 콘셉트와 소품을 제안하고, 견적·광고주 승인부터 현장 적용까지 진행',
+              '더현대 서울 LG전자 플래그십 리뉴얼 소품 연출 참여 및 오픈 제작물 승인·발주 조율'
             ] },
             { title: '신제품 출시·판촉 연출', items: [
               'DIOS·트롬 워시타워·OLED TV·스탠바이미 등 신제품 출시 POP 기획 및 연출존 조성',
